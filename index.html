@@ -10,6 +10,39 @@ body.dark{--bg:#101a29;--paper:#19273a;--text:#edf4ff;--muted:#b4c5d8;--line:#35
 @media print{body{margin:0;background:white!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}#desk,#notice,#previewTools,dialog{display:none!important}#printView,#paper{width:auto;min-width:0;overflow:visible;background:white;min-height:0}.sheet{margin:0;box-shadow:none}.sheet:last-child{break-after:auto}}
 
 #gate{min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:linear-gradient(135deg,#102541,#1b3950 62%,#07595e);color:#1b2a4a}#gate[hidden]{display:none}.gatebox{width:min(430px,100%);background:#fff;border-radius:24px;padding:clamp(24px,5vw,40px);box-shadow:0 22px 55px #05162655}.gatebox h1{font-size:30px;margin:3px 0 16px}.seal{color:#00787d;margin-bottom:24px}.gatebox small{font-weight:600;color:#00787d}.gatefoot{border-top:1px solid #dce4ec;margin-top:24px;padding-top:15px;font-size:13px;color:#55677f}.gatebox p{color:#52647b;line-height:1.9}.gatebox input{color:#19293e;background:white;border-color:#adbaca}.gatebox button{width:100%;margin-top:14px}.gatebox label{color:#253c50}.gatebox input{display:block;width:100%;min-height:48px;margin:6px 0;font-size:18px;letter-spacing:.2em}.gatebox button{min-height:46px}#response{color:#934026;margin:12px 0 0}#desk[hidden],#syncbar [hidden]{display:none!important}#sessionNotice{background:#fff0ce;color:#613800;text-align:center;font-weight:bold;padding:8px}#syncbar{padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:12px;flex-wrap:wrap}#syncStatus{flex:1 1 220px;font-size:14px;font-weight:600;color:var(--accent)}#syncStatus.bad{color:var(--warn)}#syncbar button{min-height:42px}#signOut{color:var(--warn)}@media print{#syncbar{display:none!important}}
+
+#planPreview{padding:14px;background:var(--tint);border-radius:10px;overflow-wrap:anywhere}.guide{margin-bottom:12px}.guide b{color:var(--accent)}.rosterRow[data-saved] small{color:var(--accent)}.rosterRow[data-saved]{background:var(--tint)}#dialog.bulk button{padding-inline:8px}#notice{pointer-events:none}
+/* دفتر المعلّم: shared RTL type, compact entries and mobile control placement. */
+#area{margin:0 0 14px}#area label,.navGroup small{font-size:12px;color:#bdcfe2}#area select{margin-top:5px;font-size:14px;color:white;border-color:#526580;background:#263d60;padding:6px;width:100%;min-height:44px}
+.navGroup{margin-bottom:11px}.navGroup small{display:block;margin-inline-start:13px}.navGroup button:nth-child(n){margin:1px 0;padding:7px 10px;font-size:14px;min-height:42px}.navGroup button.sub{padding-inline-start:20px;font-weight:400}
+#desk .touchLabel,#desk .extras,.toggleFilters,#showSync{display:none}.otherLinks button{justify-content:flex-start;min-height:48px}
+.strip,.hint,.rosterProgress{font-size:14px;margin:10px 0;background:var(--bg);color:var(--muted);border-radius:10px;padding:9px 12px}
+.course{padding:12px 0;border-top:1px solid var(--line)}.course small,.rosterRow small,.metrics b{display:block}
+.taskGrid,.metrics,.quick{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));margin:12px 0}.taskGrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.taskGrid button{display:flex;align-items:flex-start;flex-direction:column;gap:2px;text-align:right;min-width:0;padding:10px;color:var(--accent);background:var(--tint);border:1px solid transparent;line-height:1.5}.taskGrid button:hover{border-color:var(--accent)}
+.taskGrid .late,.taskGrid .review{background:var(--help);color:var(--warn)}.taskGrid .measure,.taskGrid .check{color:var(--purple);background:var(--violet)}.taskGrid button:disabled{background:var(--bg);color:var(--muted);opacity:1}.taskGrid strong{font-size:22px;line-height:1.3}
+.metrics{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.growth .metrics{grid-template-columns:repeat(6,minmax(0,1fr))}.metrics>div{border-inline-start:3px solid var(--accent);padding-inline-start:10px}.metrics b{font-size:19px;font-variant-numeric:tabular-nums}.growth{padding:12px 0;border-top:1px solid var(--line);margin-top:12px}.growth>.between{color:var(--accent)}
+.timeline{margin-top:10px}.timeline div{margin:12px 4px;padding-inline-start:14px;border-inline-start:2px solid var(--accent);overflow-wrap:anywhere}.timeline time{font-size:13px;color:var(--muted);margin-inline-end:12px}.origin{margin-bottom:12px}
+.compare{padding:10px 0;border-bottom:1px solid var(--line)}.compare div{display:grid;grid-template-columns:50px 1fr 65px;align-items:center;gap:6px}.compare meter{width:100%;height:16px}.compare meter::-webkit-meter-optimum-value{background:var(--accent)}.compare div:first-of-type meter::-webkit-meter-optimum-value{background:var(--muted)}
+dialog.bulk{width:min(900px,96vw)}.registerFields{grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr))}.rosterProgress progress{accent-color:var(--accent);height:10px;max-width:100%}
+.rosterRow{display:grid;grid-template-columns:minmax(130px,2fr) minmax(95px,1fr) 98px minmax(140px,1.4fr);gap:10px;align-items:center;padding:10px 2px;border-top:1px solid var(--line)}.rosterRow>*{min-width:0}.rosterRow label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}.rosterRow output{font-size:14px;color:var(--accent);font-weight:bold}.rosterRow [aria-invalid=true]{border-color:var(--warn);background:var(--help)}.rosterRow [aria-invalid=true]~output{color:var(--warn)}
+#dialog input:not([type=checkbox]),#dialog select,#dialog textarea{font-size:16px;min-width:0;min-height:44px}#dialog label{min-width:0;overflow-wrap:anywhere}#dialog .actions{z-index:4}.quick{align-items:end;background:var(--tint);padding:10px;border-radius:12px}.quick button{color:var(--accent);min-height:44px}.extraFields{margin-top:14px}#dialog .fields{margin-block:10px}#dialog #err:not([hidden]){position:sticky;bottom:51px;background:var(--help);padding:10px;z-index:5}
+@media screen and (min-width:811px){#desk main:has(#syncbar){padding-top:12px}#desk #syncbar{padding:0 0 6px;margin-bottom:8px}#syncbar~#save:not(.bad){display:none}#desk main:has(#syncbar) header{margin-bottom:8px}}
+@media(max-width:1200px){.taskGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:811px) and (max-width:1100px){.navGroup{display:contents}.navGroup small{display:none}#area{position:absolute;inset-inline-end:18px;top:6px}#area label{font-size:0}#area select{margin:0}.brand{min-height:42px}}
+@media screen and (min-width:811px) and (max-width:1100px){#filters:not(.expanded)>:not(.toggleFilters){display:none}#filters{padding:4px 10px}.toggleFilters{display:flex;width:100%;justify-content:space-between;border:0;color:var(--accent)}.scroll .register td{padding:6px}.scroll .register{white-space:normal}}
+@media screen and (max-width:810px){
+ #desk{padding-bottom:calc(74px + env(safe-area-inset-bottom))}aside{display:flex;flex-direction:row;align-items:center;padding:8px 12px;gap:8px;overflow:visible;justify-content:space-between}.brand{margin:0;gap:7px}.brand small,.navGroup small,#desk .wideLabel,#desk .sub,#crumb{display:none}.brand b{font-size:15px;white-space:nowrap}.brand svg{width:28px}#area{margin:0;width:min(51%,265px);min-width:0}#area label{font-size:0}#area select{font-size:14px;margin:0}
+ #desk nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:9;background:var(--paper);padding:5px 4px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);gap:2px;overflow:visible}.navGroup{display:contents}#desk nav button.dock{display:flex;justify-content:center;flex-direction:column;gap:3px;font-size:12px;min-width:0;width:100%;min-height:56px;line-height:1.3;margin:0;padding:5px 0;color:var(--muted)}#desk nav .touchLabel{display:inline}#desk nav button.active,#desk nav button:hover{background:var(--tint);color:var(--accent)}#notice{bottom:86px}
+ #desk #syncbar{display:flex;margin:0 0 8px;padding:0 0 6px;gap:4px}#syncbar:not(.opened) :is(#signOut,#syncNow){display:none}#desk #syncStatus{font-size:12px;flex:1 1 150px}#desk #showSync{display:inline-flex;order:1;font-size:13px}#desk #syncbar button{min-height:44px;padding:4px 9px}
+ main{padding:10px}#tools button:not([data-act=batch]){display:none}#tools button[data-act=batch]{font-size:13px;color:var(--accent);background:var(--tint)}header h1{font-size:19px}#save{margin:4px 0;font-size:12px}#save:not(.bad){line-height:1.4}#syncbar~#save:not(.bad){display:none}#desk header{gap:5px;margin-bottom:7px}
+ #filters:not(.expanded)>:not(.toggleFilters){display:none}#filters{padding:0;margin:8px 0 12px;border-radius:10px}#filters.expanded{padding:0 9px 8px}.toggleFilters{width:100%;padding:6px 10px;display:flex;justify-content:space-between;border:0;gap:8px;background:transparent}.toggleFilters span{max-width:62%;overflow-wrap:anywhere;color:var(--accent);text-align:end}.toggleFilters span:after{content:' ⌄';margin-inline-start:6px}.expanded .toggleFilters span:after{content:' ⌃'}
+ button,summary{min-height:44px}summary{padding:9px 0}input:not([type=checkbox]),select,textarea{font-size:16px;min-height:44px}main .panel,main .item{padding:12px}main h2{font-size:17px}main .panel h3,.item p,.item b,.course b{overflow-wrap:anywhere}.taskGrid{gap:6px}.taskGrid button{padding:7px;font-size:13px}.taskGrid strong{font-size:20px}.metrics,.growth .metrics{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.metrics b{font-size:16px}.metrics>div{padding-inline-start:6px}.metrics small{font-size:12px}
+ #content .responsive,#content .responsive tbody{display:block;white-space:normal;width:100%;min-width:0}#content .responsive thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}#content .responsive tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;border:1px solid var(--line);border-radius:12px;padding:10px;margin:10px 0}#content .responsive td{display:block;min-width:0;border:0;padding:2px;text-align:right;overflow-wrap:anywhere;white-space:normal}#content .responsive td[data-heading]:before{content:attr(data-heading);display:block;font-size:12px;color:var(--muted)}#content .responsive td:first-child,#content .responsive td:last-child{grid-column:1/-1}#content .responsive td:first-child{font-weight:700;color:var(--accent);font-size:16px}#content .responsive td:first-child:before{display:none}#content .responsive td:last-child button.primary{width:100%}
+ dialog#dialog{width:min(100%,700px);max-width:100%;max-height:96dvh;padding:14px;border-radius:16px;margin:auto}dialog#dialog .actions{bottom:-14px;flex-wrap:nowrap;padding:10px 0 calc(10px + env(safe-area-inset-bottom))}dialog#dialog .actions button.primary{flex:1}.rosterRow{grid-template-columns:1fr 1fr}.rosterRow>div{grid-column:1/-1}.rosterRow>output,.rosterRow>[data-proof]{grid-column:1/-1}.rosterRow small{display:inline;margin-inline-start:10px}.course{gap:6px}.course>.line{width:100%}.course button{flex:1}.quick{grid-template-columns:1fr 1fr}.quick button{grid-column:1/-1}.item .line{flex-wrap:wrap;min-width:0}
+}
+@media screen and (min-width:355px) and (max-width:520px){#dialog .fields.registerFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}#dialog .registerFields label:has([name=unit]){grid-column:1/-1}#dialog .registerFields :is(input,select){width:100%;max-width:100%;padding-inline:6px}#dialog.bulk .hint{margin-block:6px;padding:6px 8px}}
+@media(max-width:440px){#dialog .fields{grid-template-columns:minmax(0,1fr)}.registerFields{gap:4px}#filters .grid{grid-template-columns:minmax(0,1fr)}.brand svg{width:22px}.taskGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bench{grid-template-columns:88px minmax(0,1fr) 52px}}
 </style></head><body>
 <div id="sessionNotice" role="alert" hidden>تنتهي الجلسة خلال دقيقتين. احفظ النموذج قبل إغلاق الصفحة.</div><section id="gate" dir="rtl"><div class="gatebox"><div class="seal"><svg width="48" height="48" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M16 26Q10 21 2 22V7Q10 7 16 12Q22 7 30 7V22Q22 21 16 26V12M10 4L16 7L22 4"/></svg></div><small>بوابة المدرسة · مساحة المعلمين</small><h1>خطط التمكين</h1><form id="authArea"><label for="schoolKey">كلمة المرور الموحدة</label><input type="password" id="schoolKey" required autocomplete="current-password" pattern="\S{6}" title="6 خانات دون مسافات" aria-describedby="hint"><small id="hint">٦ خانات دون مسافات</small><button class="primary" id="enter" type="submit">دخول البوابة</button><p id="response" role="status"></p></form><div class="gatefoot">العلوم والرياضيات   •   الثاني المتوسط</div></div></section>
 <div id="desk" hidden><aside><div class="brand"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="#5ce1d3" stroke-width="3" stroke-linejoin="round"><path d="M24 39C18 34 11 33 4 33V11Q16 11 24 18Q32 11 44 11V33Q32 33 24 39ZM24 18V39"/><path stroke="white" d="m14 7 10 5L34 7M10 20l8 3m12 0 8-3m-28 6 8 3m12 0 8-3"/></svg><div><b>خطط التمكين</b><small>الثاني المتوسط · TIMSS 2027</small></div></div><nav id="nav"></nav><div class="school">بوابة المدرسة<small>تعليم عسير</small></div></aside>
@@ -67,7 +100,7 @@ function kind(v,hold){
 }
 function rows(seed,checks=[],extra=false){
  return seed.students.flatMap(p=>domains.slice(0,extra?8:6).map((domain,i)=>{
-   const c=checks.findLast(x=>x.student===p.id&&x.domain===domain),raw=p.scores[i]??null;
+   const c=checks.filter(x=>x.student===p.id&&x.domain===domain).reduce((prev,y)=>!prev||(y.date||'')>=(prev.date||'')?y:prev,null),raw=p.scores[i]??null;
    const hold=!c&&i>=2&&i<6&&p.scores.slice(2).every(x=>x===0),score=c?c.value:raw;
    return {student:p.id,name:p.name,subject:subject(domain),domain,raw,score,kind:kind(score,hold),hold,total:p.total,material:subject(domain)==='العلوم'?p.science:p.math};
  }));
@@ -122,17 +155,25 @@ function measure(v){
  const n=String(v).trim().replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[۰-۹]/g,c=>c.charCodeAt(0)-1776).replace(/[٫,]/,'.');
  if(!/^\d+(\.\d+)?$/.test(n)||+n>100)throw Error('أدخل درجة بين 0 و100');return +n;
 }
+function percent(value,total){
+ const parse=x=>{const str=String(x??'').trim().replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[۰-۹]/g,c=>c.charCodeAt(0)-1776).replace(/[٫,]/,'.');
+ if(!/^\d+(\.\d+)?$/.test(str)||!Number.isFinite(+str))throw Error('أدخل رقمًا صالحًا');return +str};
+ const max=parse(total);if(max<=0||max>100000)throw Error('الدرجة العظمى من أكثر من صفر إلى 100000');
+ if(!String(value??'').trim())return null;const score=parse(value);if(score>max)throw Error('الدرجة أعلى من العظمى');return +(score/max*100).toFixed(2)
+}
 function impact(a,b,t){return {delta:a==null||b==null?null:+(b-a).toFixed(2),mastered:b==null?null:b>=65,met:b==null?null:b>=t}}
 function latest(list,scope){return list.filter(x=>Object.entries(scope).every(([k,v])=>x[k]===v)).reduce((a,b)=>!a||b.date>=a.date?b:a,null)}
 function summary(pairs){let ds=pairs.filter(([a,b])=>a!=null&&b!=null).map(([a,b])=>b-a);return {n:ds.length,mean:ds.length?+(ds.reduce((x,y)=>x+y,0)/ds.length).toFixed(2):null}}
 function result(w,p,id){
  const f=T.view(p,id),scope={student:id,domain:f.domain,cycle:p.id},ms=w.measures.filter(x=>x.cycle===p.id&&x.student===id);
- const pre=latest(ms,{...scope,type:'pre'})||f.baselines?.[id],a=pre?pre.value:f.pre[id];
+ const baseline=f.baselines?.[id],recorded=latest(ms,{...scope,type:'pre'});
+ const pre=recorded&&(!baseline||recorded.date>=baseline.date)?recorded:baseline,a=pre?pre.value:f.pre[id];
  const post=latest(ms.filter(x=>x.date>=(pre?.date||'')),{...scope,type:'post',series:pre?.series||'A'});
  const events=w.events.filter(x=>x.cycle===p.id&&x.student===id),n=events.filter(x=>x.done).length;
- return {a,b:post?.value??null,pre,post,ms,events,n,status:n===f.slots.length?'مكتملة':events.length?'قيد التنفيذ':'لم تبدأ',...impact(a,post?.value,f.target)};
+ const supported=!!post&&a!=null&&events.some(x=>x.done&&x.attendance==='حاضر'&&x.when>=(pre?.date||'')&&x.when<=post.date);
+ return {supported,a,b:post?.value??null,pre,post,ms,events,n,status:n===f.slots.length?'مكتملة':events.length?'قيد التنفيذ':'لم تبدأ',...impact(a,post?.value,f.target)};
 }
-Object.assign(T,{measure,impact,latest,summary,result});
+Object.assign(T,{percent,measure,impact,latest,summary,result});
 })();
 
 ;;(()=>{
@@ -187,8 +228,9 @@ Object.assign(T,{save,readWork,seal,openBackup,valid});
 ;;(()=>{
 'use strict';
 const T=globalThis.TK??={};
-const reports={individual:'خطط فردية',group:'الخطة الجماعية',cards:'بطاقات مختصرة',matrix:'مصفوفة الاحتياج',summary:'التقرير التنفيذي',log:'سجل التنفيذ',effect:'قياس الأثر',student:'ورقة عمل الطالب',teacher:'مفتاح المعلم',portfolio:'ملف الشواهد'};
-function center(a){const {sel,check,btn,panel}=a;return panel('إعداد المستند',`<form id="opts"><div class="fields">${sel('report','نوع التقرير',reports,'individual',null)}${sel('mode','نطاق الطباعة',{filtered:'نتائج الفلاتر الحالية',selected:`الطلاب المحددون (${a.selected.size})`,current:'الطالب الحالي'+(a.active?' · '+a.person(a.active).name:''),all:'جميع طلاب الصف دون فلاتر'},a.selected.size?'selected':'filtered',null)}${check('sign','إظهار خانات التوقيع',true)}${check('hide','إخفاء أسماء الطلاب')}${check('eco','طباعة اقتصادية')}${check('only','خطط محفوظة فقط دون المقترحات')}</div><hr><details><summary>أقسام ملف الشواهد</summary><div class="names">${Object.keys(reports).slice(0,7).map(k=>check('part'+k,reports[k],['summary','matrix','log','effect'].includes(k))).join('')}</div></details><hr><p>تبدأ خطة كل طالب في صفحة مستقلة. يظهر وصف «مقترح» عند غياب خطة محفوظة. أوراق العمل تتبع فلاتر المادة والمجال والمستوى والأسئلة المختارة.</p><br>${btn('preview','معاينة المستند','primary')}</form>`)}
+const reports={individual:'خطط فردية',group:'الخطة الجماعية',cards:'بطاقات مختصرة',matrix:'مصفوفة الاحتياج',summary:'التقرير التنفيذي',log:'سجل التنفيذ',effect:'قياس الأثر',student:'ورقة عمل الطالب',teacher:'مفتاح المعلم',portfolio:'ملف الشواهد',history:'سجل التقدم التراكمي'};
+const portfolioKeys=[...Object.keys(reports).slice(0,7),'history'];
+function center(a){const {sel,check,btn,panel}=a;return panel('إعداد المستند',`<form id="opts"><div class="fields">${sel('report','نوع التقرير',reports,'individual',null)}${sel('mode','نطاق الطباعة',{filtered:'نتائج الفلاتر الحالية',selected:`الطلاب المحددون (${a.selected.size})`,current:'الطالب الحالي'+(a.active?' · '+a.person(a.active).name:''),all:'جميع طلاب الصف دون فلاتر'},a.selected.size?'selected':'filtered',null)}${check('sign','إظهار خانات التوقيع',true)}${check('hide','إخفاء أسماء الطلاب')}${check('eco','طباعة اقتصادية')}${check('only','خطط محفوظة فقط دون المقترحات')}</div><hr><details><summary>أقسام ملف الشواهد</summary><div class="names">${portfolioKeys.map(k=>check('part'+k,reports[k],['summary','matrix','log','effect','history'].includes(k))).join('')}</div></details><hr><p>تبدأ خطة كل طالب في صفحة مستقلة. يظهر وصف «مقترح» عند غياب خطة محفوظة. أوراق العمل تتبع فلاتر المادة والمجال والمستوى والأسئلة المختارة.</p><br>${btn('preview','معاينة المستند','primary')}</form>`)}
 function snapshot(rows,ids,mode){if(!['filtered','selected','current','all'].includes(mode))throw Error('نطاق غير صالح');return structuredClone(mode==='filtered'||mode==='all'?rows:rows.filter(r=>ids.includes(r.student)))}
 async function preview(a,kind,id){
  const {btn,fmt,e,person,uniq,table,staff,avg,delta,decision,K}=a,$=s=>document.querySelector(s),paper=$('#paper'),panel=$('#printView'),options=kind==='center'?Object.fromEntries(new FormData($('#opts'))):{sign:true},report=options.report||({plan:'group',one:'individual'}[kind]||kind),mode=options.mode||(kind==='one'?'current':a.selected.size?'selected':'filtered');
@@ -208,14 +250,14 @@ async function preview(a,kind,id){
  const pages=[],title=d=>`<div class="meta"><b>${e(d)}</b></div>`,line=(s,x)=>`<p><b>${s}:</b> ${e(x)}</p>`,item=t=>`<div class="item">${t}</div>`;
  function section(label,land,subjects,tag='',signed=true){const parts=[],sub=uniq(subjects).join(' • ');pages.push({label,tag,land,sub,parts,sign:signed&&options.sign?`<div class="sign">${uniq(subjects).map(s=>`<div>معلم ${s}<br><b>${e(staff.teachers[s])}</b></div>`).join('')}<div>مدير المدرسة<br><b>${e(staff.principal)}</b></div></div>`:''});return parts}
  function fields(parts,entries){for(const [k,v] of entries)if(v)for(let j=0;j<String(v).length;j+=360)parts.push(line(k+(j?' (تابع)':''),String(v).slice(j,j+360)))}
- const subs=items=>uniq(items.map(r=>T.subject(r.domain))),head=(r)=>r.domain+' · '+K[r.u?.kind||r.kind]+' · '+(r.p?'خطة محفوظة':'مقترح');
+ const subs=items=>uniq(items.map(r=>T.subject(r.domain))),head=(r)=>r.domain+' · '+K[r.u?.kind||r.kind]+' · '+(r.p?'خطة محفوظة · '+a.detailStatus(r):'مقترح');
  function details(parts,r,individual){const {u,v}=r;parts.push(title(head(r)),line('المعلم',`${u.teacher}   |   ${u.start} — ${u.end||'مفتوحة'}   |   المستهدف ${fmt(u.target)}`));
  if(individual)parts.push(line('القياس',`قبلي ${fmt(v?v.a:r.score)}   |   بعدي ${fmt(v?.b)}   |   التغيّر ${v?.delta??'غير مكتمل'}   |   ${v?decision(v):r.hold?'تحقق من المشاركة':'لم يُقَس بعد'}`));
  if(r.hold){parts.push(line('الإجراء','تأكيد المشاركة أو تسجيل قياس بديل قبل اعتماد التدخل.'));return;}
  fields(parts,[['الهدف',u.goal],['مفاهيم للفحص',u.concept],['الاستراتيجية',u.strategy],['النشاط',u.activity],['التقويم',u.tool],['أسئلة الدليل',u.qids.map(q=>q.split('-').at(-1)).join('، ')],['ملاحظات',u.notes],['التوصيات',u.next]]);
  if(r.p)for(const s of T.lessons(u)){let ev=v?.events.find(x=>x.slot===s.id);parts.push(line('الجدول',`الأسبوع ${s.week}   •   الحصة ${s.lesson}   •   ${s.minutes} دقيقة   •   ${s.date||'لم يحدد تاريخ'}${individual?'   •   '+(ev?.done?'مكتملة':'لم تنفذ'):''}`));if(individual)fields(parts,[['الشاهد',ev?.proof]])}
  else parts.push(line('الجدول المقترح','الأسبوع 1 · الحصة 1 · 45 دقيقة'))}
- const partsList=report==='portfolio'?Object.keys(reports).slice(0,7).filter(k=>options['part'+k]):[report];
+ const partsList=report==='portfolio'?portfolioKeys.filter(k=>options['part'+k]):[report];
  for(const key of partsList){
   if(key==='student'||key==='teacher'){
    const t=section(reports[key],false,subs(questions),'',false);if(key==='student')t.push(line('الاسم','...........................................      التاريخ: ...............................'));
@@ -224,6 +266,16 @@ async function preview(a,kind,id){
   if(key==='group')for(const k of uniq(plans.map(x=>x.p?.id||x.domain+x.kind))){const list=plans.filter(x=>(x.p?.id||x.domain+x.kind)===k),r=list[0],t=section(reports[key],true,subs(list),r.domain);details(t,r.p?{...r,u:r.p.base}:r,false);for(let i=0;i<list.length;i+=8)t.push(title('المستهدفون ضمن النطاق · '+list.length)+table(['الطالب','القبلي','المستهدف','البعدي','التغير','القرار'],list.slice(i,i+8).map(x=>[e(name(x.student)),fmt(x.v?x.v.a:x.score),fmt(x.u.target),fmt(x.v?.b),delta(x.v?.delta),x.v?decision(x.v):K[x.kind]])))}
   if(key==='cards')for(let i=0;i<ids.length;i+=4){let slice=ids.slice(i,i+4),t=section(reports[key],true,subs(rs),'',false);for(const sid of slice){let list=rs.filter(x=>x.student===sid);t.push(item('<b>'+e(name(sid))+'</b>'+table(list.map(x=>x.domain),[list.map(x=>fmt(x.score)),list.map(x=>K[x.kind]||'—')])))} }
   if(key==='matrix'){const ds=uniq(rs.map(r=>r.domain)),t=section(reports[key],true,subs(rs));for(let i=0;i<ids.length;i+=7)t.push(table(['الطالب',...ds],ids.slice(i,i+7).map(sid=>[e(name(sid)),...ds.map(d=>{let r=rs.find(x=>x.student===sid&&x.domain===d);return r?.hold?'تحقق':fmt(r?.score)})])))}
+  if(key==='history')for(const sid of ids){
+   const list=rs.filter(x=>x.student===sid),t=section(reports.history,false,subs(list),name(sid));
+   t.push(title('الطالب: '+name(sid)));
+   for(const r of list){
+    const cycles=live.filter(x=>x.student===sid&&x.domain===r.domain);
+    t.push(title(r.domain+' · التشخيص '+(r.hold?'معلّق':fmt(r.score))));
+    for(const x of cycles)t.push(line('الدورة '+x.u.start,`${a.detailStatus(x)} · قبلي ${fmt(x.v.a)} · مرحلي ${fmt(a.interimScore(x))} · بعدي ${fmt(x.v.b)} · التغيّر بالنقاط ${x.v.delta??'—'} · المستهدف ${fmt(x.u.target)}`));
+    for(const h of a.historyRows(sid,r.domain,new Set(cycles.map(x=>x.p.id))))fields(t,[[h.date+' · '+h.label,h.info]]);
+   }
+  }
   if(key==='summary'){const t=section(reports[key],true,subs(rs));t.push(title(`النطاق: ${ids.length} طالبًا · ${rs.length} نتيجة`),table(['المجال','المتوسط','علاج','تعزيز','إثراء','تحقق','تشخيص'],uniq(rs.map(x=>x.domain)).map(d=>{const g=rs.filter(x=>x.domain===d);return [d,fmt(avg(g.map(x=>x.score).filter(x=>x!=null))),...['treat','support','enrich','verify','diagnose'].map(k=>g.filter(x=>x.kind===k).length)]})),line('تنبيه','تدخل الأصفار المسجلة ضمن المتوسط الأصلي، ولا تُصنّف المشاركة المعلقة علاجًا.'))}
   if(['effect','log'].includes(key)&&live.length){const t=section(reports[key],true,subs(live));if(key==='effect'){let s=T.summary(live.map(r=>[r.v.a,r.v.b]));t.push(title(`الأزواج المكتملة: ${s.n} | متوسط التغير: ${s.mean??'غير مكتمل'} نقطة`));for(let i=0;i<live.length;i+=6)t.push(table(['الطالب','المجال','القبلي','البعدي','التغير','المستهدف','القرار'],live.slice(i,i+6).map(({student,domain,u,v})=>[e(name(student)),domain,fmt(v.a),fmt(v.b),delta(v.delta),fmt(u.target),decision(v)])))}else for(const {u,v,student} of live)for(const s of T.lessons(u)){let ev=v.events.find(x=>x.slot===s.id);t.push(title(name(student)+' · '+u.domain),line('الحصة',`أسبوع ${s.week} · حصة ${s.lesson} · ${s.minutes} دقيقة | ${ev?.when||s.date||'—'} | ${ev?.attendance||'—'} | ${ev?.done?'مكتملة':'لم تنفذ'}`));fields(t,[['شاهد',ev?.proof]])}}
  }
@@ -262,8 +314,8 @@ function xlsx(rows){
  }
  let n=Object.keys(files).length;return new Blob([...parts,new Uint8Array(directory),new Uint8Array([...l(0x06054b50),...l(0),...u(n),...u(n),...l(directory.length),...l(pos),...u(0)])],{type:m+'.sheet'});
 }
-function exportExcel(a){const lines=[['الطالب','المادة','المجال','التدخل','المعلم','الأسبوع','الحصة','التاريخ','الدقائق','الحضور','التنفيذ','القبلي','البعدي','التغير بالنقاط','الهدف','القرار','ملاحظات الخطة','الشاهد','التوصيات','تاريخ القياس','أداة القياس']];
- for(const r of a.live.filter(x=>!a.selected.size||a.selected.has(x.student))){const {v,u}=r;for(const s of T.lessons(u)){const m=v.events.find(x=>x.slot===s.id);lines.push([r.name,r.subject,r.domain,a.K[u.kind],u.teacher,s.week,s.lesson,m?.when||s.date,s.minutes,m?.attendance,m?.done?'مكتملة':'لم تنفذ',v.a,v.b,v.delta,u.target,a.decision(v),u.notes,m?.proof,u.next,v.post?.date,v.post?.instrument])}}
+function exportExcel(a){const lines=[['الطالب','المادة','المجال','التدخل','المعلم','الأسبوع','الحصة','التاريخ','الدقائق','الحضور','التنفيذ','القبلي','البعدي','التغير بالنقاط','الهدف','القرار','ملاحظات الخطة','الشاهد','التوصيات','تاريخ القياس','أداة القياس','المرحلي','حالة الخطة','بداية الدورة','سجل القياسات']];
+ for(const r of a.live.filter(x=>!a.selected.size||a.selected.has(x.student))){const {v,u}=r;const history=a.historyRows(r.student,r.domain,new Set([r.p.id])).filter(x=>!x.label.startsWith('الحصة ')).map(x=>`${x.date} · ${x.label} · ${x.info}`).join('\n');for(const s of T.lessons(u)){const m=v.events.find(x=>x.slot===s.id);lines.push([r.name,r.subject,r.domain,a.K[u.kind],u.teacher,s.week,s.lesson,m?.when||s.date,s.minutes,m?.attendance,m?.done?'مكتملة':'لم تنفذ',v.a,v.b,v.delta,u.target,a.decision(v),u.notes,m?.proof,u.next,v.post?.date,v.post?.instrument,a.interimScore(r),a.detailStatus(r),u.start,s.id===u.slots[0]?history:''])}}
  if(lines.length===1)throw Error('لا توجد صفوف للتصدير');a.download(xlsx(lines),'Tamkeen-'+a.today()+'.xlsx')}
 
 Object.assign(T,{xlsx,exportExcel});
@@ -294,13 +346,13 @@ async function commit(next,restore=false){
  }finally{pending--}
 }
 window.addEventListener('beforeunload',a=>{if(pending||unsafe){a.preventDefault();a.returnValue=''}});
-const modal=(title,body,action=null,label='حفظ')=>{const d=$('#dialog');dialogAction=action;d.innerHTML=`<form><div class="between"><h2>${title}</h2>${btn('close','إغلاق','link')}</div>${body}<p id="err" class="error" role="alert" hidden></p><div class="actions">${action?`<button type="submit" class="primary">${label}</button>`:''}${btn('close',action?'إلغاء':'رجوع')}</div></form>`;if(!d.open)d.showModal();d.scrollTop=0};
+const modal=(title,body,action=null,label='حفظ')=>{const d=$('#dialog');dialogAction=action;d.classList.remove('bulk','planner');d.innerHTML=`<form><div class="between"><h2>${title}</h2>${btn('close','إغلاق','link')}</div>${body}<p id="err" class="error" role="alert" hidden></p><div class="actions">${action?`<button type="submit" class="primary">${label}</button>`:''}${btn('close',action?'إلغاء':'رجوع')}</div></form>`;d.classList.toggle('bulk',!!d.querySelector('#roster'));d.querySelectorAll('[name=value],[name=target]').forEach(x=>x.inputMode='decimal');if(!d.open)d.showModal();d.scrollTop=0};
 $('#dialog').onsubmit=async event=>{event.preventDefault();const form=event.target,submit=event.submitter;if(!dialogAction||submit?.disabled)return;if(submit)submit.disabled=true;try{const res=await dialogAction(Object.fromEntries(new FormData(form)),form);if(res!==false){$('#dialog').close();render()}}catch(ex){warn(ex)}finally{if(submit)submit.disabled=false}};
 function download(blob,file){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),15000)}
 function backup(){modal('نقل السجل وحمايته',`<p>تُنقل الخطط والحصص والنتائج بين المتصفحات بملف مشفر. لا تنتقل بمجرد نسخ البوابة. احتفظ بالعبارة منفصلة؛ لا يمكن استعادتها.</p><hr>${inp('pass','عبارة المرور للنسخة الاحتياطية','','password','minlength="8" required autocomplete="new-password"')}${inp('repeat','تأكيد العبارة عند التصدير','','password','autocomplete="new-password"')}<p class="muted">للتصدير اترك اختيار الملف فارغًا.</p><hr>${inp('file','للاستعادة فقط: اختر نسخة JSON','','file','accept=".json"')}`,async o=>{if(!o.file.name){if(o.pass!==o.repeat)throw Error('العبارتان غير متطابقتين');download(new Blob([JSON.stringify(await T.seal(w,o.pass))],{type:'application/json'}),'Tamkeen-'+today()+'.backup.json');return}
  if(o.file.size>16777216)throw Error('حجم الملف غير مقبول');let x;try{x=await T.openBackup(JSON.parse(await o.file.text()),o.pass,S)}catch{throw Error('عبارة غير صحيحة أو نسخة تالفة أو غير مطابقة. لم يتغير سجلك.')}
  if(!confirm(`النسخة: ${x.plans.length} خطة و${x.measures.length} قياس. هل تريد استبدال السجل الحالي؟ ألغِ الآن إن كنت تريد تصدير نسخة حالية أولًا.`))return false;await commit(x,true);f={};tab=7;selected.clear();active='';say('تمت استعادة السجل')},'تصدير أو استعادة')}
-const matchesPlan=(p,id)=>{const u=T.view(p,id),v=T.result(w,p,id);return (!f.cog||u.qids.some(q=>Q.some(x=>x.id===q&&x.cog===f.cog)))&&(!f.status||v.status===f.status||f.status===decision(v))&&(!f.from||u.end>=f.from)&&(!f.to||u.start<=f.to)};
+const matchesPlan=(p,id)=>{const u=T.view(p,id),v=T.result(w,p,id);return (!f.cog||u.qids.some(q=>Q.some(x=>x.id===q&&x.cog===f.cog)))&&(!f.status||v.status===f.status||detailStatus({v,p,u})===f.status||f.status===decision(v))&&(!f.from||u.end>=f.from)&&(!f.to||u.start<=f.to)};
 const decision=v=>v.mastered==null?'لم يُقَس بعد':v.mastered?'تحقق الإتقان':'إعادة معالجة';
 function collect(){const a=T.rows(S,w.checks,true),extra=f.domain&&D.indexOf(f.domain)>=6||f.kind==='diagnose'||tab===4;
  const filter={...f,domains:f.domain?[f.domain]:[],band:bands[f.range],students:f.who?[f.who]:[],kind:''};
@@ -315,7 +367,7 @@ function collect(){const a=T.rows(S,w.checks,true),extra=f.domain&&D.indexOf(f.d
 }
 const subjects=['العلوم','الرياضيات'],names=Object.fromEntries(P.map(p=>[p.id,p.name])),listD=()=>D.filter(d=>!f.subject||T.subject(d)===f.subject),scopeRows=()=>selected.size?rows.filter(r=>selected.has(r.student)):rows;
 function filters(){const q=tab===5;return `<div class="grid">${sel('subject','المادة',subjects,f.subject,'جميع المواد')}${sel('domain','المجال',listD(),f.domain,'جميع المجالات')}${q?'':sel('who','الطالب',names,f.who,'جميع الطلاب')+sel('kind','نوع التدخل',K,f.kind)+sel('range','شريحة الدرجة',Object.keys(bands),f.range)}${q?sel('cog','المستوى المعرفي',['معرفة','تطبيق','استدلال'],f.cog):''}</div>
- ${q?'':`<details ${wide?'open':''} id="more"><summary>بحث وفلاتر إضافية ${f.query||f.status||f.from||f.to||f.cog||f.metric?'•':''}</summary><div class="grid">${inp('query','ابحث بالاسم',f.query,'search')}${sel('metric','احتساب الشريحة',{material:'درجة المادة',total:'الإجمالي'},f.metric,'درجة المجال')}${sel('cog','المستوى المعرفي',['معرفة','تطبيق','استدلال'],f.cog)}${sel('status','التنفيذ والقياس',['لم تبدأ','قيد التنفيذ','مكتملة','لم يُقَس بعد','تحقق الإتقان','إعادة معالجة'],f.status)}${inp('from','من',f.from,'date')}${inp('to','إلى',f.to,'date')}</div><small>الفترة والمستوى المعرفي وحالة التنفيذ تخص الخطط المحفوظة. البحث بالاسم يُطبّق عند الخروج من الحقل.</small></details>`}
+ ${q?'':`<details ${wide?'open':''} id="more"><summary>بحث وفلاتر إضافية ${f.query||f.status||f.from||f.to||f.cog||f.metric?'•':''}</summary><div class="grid">${inp('query','ابحث بالاسم',f.query,'search')}${sel('metric','احتساب الشريحة',{material:'درجة المادة',total:'الإجمالي'},f.metric,'درجة المجال')}${sel('cog','المستوى المعرفي',['معرفة','تطبيق','استدلال'],f.cog)}${sel('status','التنفيذ والقياس',['لم تبدأ','قيد التنفيذ','مكتملة','لم يُقَس بعد','تحقق الإتقان','إعادة معالجة','مسودة','مجدولة','متأخرة','بانتظار القياس','مكتملة بنجاح','مغلقة','قياس دون تنفيذ موثّق'],f.status)}${inp('from','من',f.from,'date')}${inp('to','إلى',f.to,'date')}</div><small>الفترة والمستوى المعرفي وحالة التنفيذ تخص الخطط المحفوظة. البحث بالاسم يُطبّق عند الخروج من الحقل.</small></details>`}
  <div class="between"><div class="line" data-testid="scope" data-counts="${[rows.length,rows.filter(r=>r.kind==='treat').length,rows.filter(r=>r.hold).length]}">${q?`عدد الأسئلة المطابقة: ${questions().length}`:`<b>${visible.length} من ${P.length} طالبًا</b> <small>· ${rows.length} نتيجة مجال${selected.size?' · المحدد ضمن النطاق: '+visible.filter(id=>selected.has(id)).length+' من '+selected.size:''}</small>${rows.some(r=>r.hold)?'<span class="chip verify">حالة مشاركة للمراجعة</span>':''}`}</div><div class="line">${!q?btn('choose','تحديد طلاب','link'):''}${btn('clear','مسح الفلاتر','link')}</div></div>`}
 function questions(){return Q.filter(q=>(!f.subject||T.subject(q.domain)===f.subject)&&(!f.domain||f.domain===q.domain)&&(!f.cog||q.cog===f.cog))}
 function qhtml(q,key=false,index='',pick=false){return `<article class="question item"><div class="between"><b>${index} ${e(q.domain)} · ${e(q.cog)}${pick?' | رقم '+q.id.split('-').at(-1):''}</b>${pick?check('q:'+q.id,'اختيار',chosen.has(q.id)):''}</div><p>${e(q.text)}</p>${q.figure?`<img class="qfig" alt="الشكل المرافق للسؤال" src="data:image/webp;base64,${S.figures[q.figure]}">`:''}${q.table?table(q.table[0].map(e),q.table.slice(1).map(row=>row.map(e))):''}${q.options?`<ol>${q.options.map(t=>`<li>${e(t)}</li>`).join('')}</ol>`:'<div class="write"></div>'}${key?`<div class="answer">الإجابة: ${e(q.options?q.options[q.key]:q.key)}<br>${e(q.rubric)}</div>`:''}</article>`}
@@ -323,7 +375,7 @@ function activities(){let qs=questions();return panel('بنك الأسئلة · 
 function dashboard(){const counts=Object.keys(K).map(k=>rows.filter(x=>x.kind===k).length);let arc=0;
  const ring=counts.map((n,i)=>{let len=n*100/(rows.length||1),s=`<circle cx="60" cy="60" r="49" fill="none" stroke="${colors[i]}" stroke-width="13" pathLength="100" stroke-dasharray="${len} ${100-len}" stroke-dashoffset="${-arc}" transform="rotate(-90 60 60)"/>`;arc+=len;return s}).join('');
  const kpis=[['المتوسط العام',fmt(avg(P.map(p=>p.total))),7],['العلوم',fmt(avg(P.map(p=>p.science))),4],['الرياضيات',fmt(avg(P.map(p=>p.math))),1],['خطط محفوظة',w.plans.length,5]];
- return `<div class="kpis">${kpis.map(([s,v,i])=>`<div class="kpi"><div class="between"><small>${s}</small>${icon(i)}</div><strong>${v}</strong><small>${i===5?'على هذا الجهاز':'الصف كاملًا · قبلي'}</small></div>`).join('')}</div>`+(rows.length?`<div class="cols">${panel('متوسط الأداء حسب المجال',D.filter(d=>rows.some(r=>r.domain===d)).map(d=>{let n=avg(rows.filter(r=>r.domain===d&&r.score!=null).map(r=>r.score));return `<div class="bench"><span>${d}</span><div class="bar"><i style="width:${n||0}%"></i></div><b>${fmt(n)}</b></div>`}).join('')+'<small>الخط العمودي يحدد حد الإتقان 65٪ · تشمل المتوسطات الأصفار المسجلة.</small>',btn('go:4','التفاصيل','link'))}
+ return overview()+`<div class="kpis">${kpis.map(([s,v,i])=>`<div class="kpi"><div class="between"><small>${s}</small>${icon(i)}</div><strong>${v}</strong><small>${i===5?'في سجل المدرسة':'الصف كاملًا · قبلي'}</small></div>`).join('')}</div>`+(rows.length?`<div class="cols">${panel('متوسط الأداء حسب المجال',D.filter(d=>rows.some(r=>r.domain===d)).map(d=>{let n=avg(rows.filter(r=>r.domain===d&&r.score!=null).map(r=>r.score));return `<div class="bench"><span>${d}</span><div class="bar"><i style="width:${n||0}%"></i></div><b>${fmt(n)}</b></div>`}).join('')+'<small>الخط العمودي يحدد حد الإتقان 65٪ · تشمل المتوسطات الأصفار المسجلة.</small>',btn('go:4','التفاصيل','link'))}
  ${panel('توزيع الاحتياج',`<div class="legend" data-testid="kinds" data-counts="${counts.slice(0,4)}"><svg viewBox="0 0 120 120" role="img" aria-label="عدد نتائج المجالات">${ring}<text x="60" y="60" fill="currentColor" text-anchor="middle" font-size="24" font-weight="bold">${rows.length}</text><text x="60" y="76" fill="currentColor" text-anchor="middle" font-size="10">نتيجة مجال</text></svg><div>${counts.map((n,i)=>n?`<div class="between"><span><i class="dot" style="background:${colors[i]}"></i>${Object.values(K)[i]}</span><b>${n}</b></div>`:'').join('')}</div></div><hr><small>كل نتيجة تخص مجالًا واحدًا لطالب واحد.</small>`,btn('go:2','إعداد خطة','link'))}</div>`:'')+matrix()}
 const tick=id=>`<input type="checkbox" data-person="${id}" aria-label="تحديد الطالب ${e(names[id])}" ${selected.has(id)?'checked':''}>`;
 const verifyBtn=r=>btn('verify:'+r.student+':'+D.indexOf(r.domain),r.hold?'تحقق من المشاركة':'تحديث التشخيص','link');
@@ -334,14 +386,14 @@ function draft(rs){let r=rs[0],d=r.domain,k=r.kind,en=k==='enrich',target=k==='s
  let ids=Q.filter(q=>chosen.has(q.id)&&q.domain===d).map(q=>q.id);
  return {domain:d,kind:k,teacher:staff.teachers[T.subject(d)],start:today(),end:'',target,concept:topics[D.indexOf(d)],goal:k==='diagnose'||k==='verify'?'تثبيت خط أساس موثوق في '+d:en?'تفسير مسألة جديدة في '+d+' وتبرير الحل بالأدلة':'تطبيق مفاهيم '+d+' في أسئلة مكافئة مع توضيح خطوات الإجابة',strategy:en?'استقصاء ومناقشة البدائل':k==='support'?'تطبيق مستقل وتغذية راجعة':'نمذجة ثم تدريب موجّه فتطبيق مستقل',activity:en?'قارن بين تفسيرين، ثم اكتب دليلًا يؤيد اختيارك.':'ابدأ بسؤال تشخيصي، ناقش سبب الخطأ ثم أعد المحاولة بمثال جديد.',tool:'بطاقة ملاحظة واختبار قصير مكافئ',qids:ids.length?ids:qs.map(q=>q.id),pre:Object.fromEntries(rs.map(t=>[t.student,t.hold?null:t.score])),notes:'',next:''}}
 function individual(){if(!visible.length)return empty();const id=active,rs=rows.filter(r=>r.student===id),p=person(id);
- return panel('خطة الطالب',`<div class="grid">${sel('active','عرض بطاقة',Object.fromEntries(visible.map(x=>[x,names[x]])),id,null)}<div><small>النتيجة الأصلية</small><h2>${fmt(p.total)} إجماليًا</h2>العلوم ${fmt(p.science)} · الرياضيات ${fmt(p.math)}</div></div><hr><p class="muted">العمود الفيروزي: نتيجة الطالب · العلامة الكحلية: متوسط الصف الأصلي · المتقطع: 65٪</p>`+rs.map(r=>{const d=D.indexOf(r.domain),mean=d<6?avg(P.map(x=>x.scores[d])):null,u=draft([r]);return `<div class="item"><div class="between"><h3>${r.domain} · ${fmt(r.score)} ${chip(r.kind)}</h3><div class="line">${verifyBtn(r)}${r.hold?'':btn('new:'+id+':'+d,'خطة فردية')}</div></div><svg width="100%" height="20" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100" height="10" fill="var(--bg)"/><rect x="${100-(r.score||0)}" width="${r.score||0}" height="10" fill="#00868a"/><path d="M35 0V10" stroke="#d59105" stroke-dasharray="2 1"/>${mean!=null?`<path d="M${100-mean} 0V10" stroke="currentColor"/>`:''}</svg><small>الصف: ${fmt(mean)} · الأصلي: ${fmt(r.raw)} · ${r.hold?'بانتظار التحقق':u.goal}</small></div>`}).join(''),btn('printOne','طباعة خطة الطالب','primary'))+saved(live.filter(x=>x.student===id))}
+ return panel('خطة الطالب',`<div class="grid">${sel('active','عرض بطاقة',Object.fromEntries(visible.map(x=>[x,names[x]])),id,null)}<div><small>النتيجة الأصلية</small><h2>${fmt(p.total)} إجماليًا</h2>العلوم ${fmt(p.science)} · الرياضيات ${fmt(p.math)}</div></div>${studentStrip(id)}<hr><p class="muted">العمود الفيروزي: نتيجة الطالب · العلامة الكحلية: متوسط الصف الأصلي · المتقطع: 65٪</p>`+rs.map(r=>{const d=D.indexOf(r.domain),mean=d<6?avg(P.map(x=>x.scores[d])):null,u=draft([r]);return `<div class="item"><div class="between"><h3>${r.domain} · التشخيص ${fmt(r.score)} ${chip(r.kind)}</h3><div class="line">${verifyBtn(r)}${r.hold?'':btn('new:'+id+':'+d,'خطة فردية')}</div></div><svg width="100%" height="20" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100" height="10" fill="var(--bg)"/><rect x="${100-(r.score||0)}" width="${r.score||0}" height="10" fill="#00868a"/><path d="M35 0V10" stroke="#d59105" stroke-dasharray="2 1"/>${mean!=null?`<path d="M${100-mean} 0V10" stroke="currentColor"/>`:''}</svg><small>الصف: ${fmt(mean)} · الأصلي: ${fmt(r.raw)} · ${r.hold?'بانتظار التحقق':e(u.goal)}</small>${growth(r)}</div>`}).join(''),btn('printOne','طباعة خطة الطالب','primary'))+saved(live.filter(x=>x.student===id))}
 
 function grouping(){const rs=scopeRows();return panel(tab===4?'المجالات والتشخيص التكميلي':tab===6?'مجموعات الإثراء':'مجموعات مقترحة',`<small>كل مجموعة تجمع الطلاب في المجال والتدخل نفسيهما. لا تُعدّ الخطة منفّذة بمجرد إنشائها.</small><hr><div class="grid">${D.flatMap((d,i)=>Object.keys(K).map(k=>{let g=rs.filter(r=>r.domain===d&&r.kind===k);if(!g.length)return '';return `<article class="item"><div class="between">${chip(k)}<b>${g.length} طلاب</b></div><h3>${d}</h3><small>${T.subject(d)} · المتوسط ${fmt(avg(g.map(x=>x.score).filter(n=>n!=null)))}</small><p>${g.map(x=>e(x.name.split(' ')[0])).join('، ')}</p><div class="line">${k==='verify'?verifyBtn(g[0]):btn('group:'+i+':'+k,'إعداد الخطة','primary')}</div></article>`})).join('')||empty()}</div>`,btn('draft',icon(11)+' إنشاء خطة'))+saved(live.filter(r=>!selected.size||selected.has(r.student)))}
-function saved(list){const ps=uniq(list.map(x=>x.p));return panel('الخطط المحفوظة · '+ps.length,ps.map(p=>`<article class="item"><div class="between"><h3>${p.base.domain} ${chip(p.base.kind)} · ${p.members.length} ${p.members.length===1?'طالب':'طلاب'}</h3><div class="line">${btn('edit:'+p.id,'تعديل الخطة')}${btn('printPlan:'+p.id,'معاينة')}${btn('again:'+p.id,'دورة جديدة')}</div></div><p>${e(p.base.goal)} · ${e(p.base.teacher)}</p><small>${e(p.base.start)} — ${e(p.base.end||'مفتوحة')} · الحصص: ${p.base.slots.length}</small>`+table(['الطالب','الموعد الأول','التنفيذ','الهدف',''],list.filter(x=>x.p===p).map(r=>[e(r.name),`أسبوع ${T.lessons(r.u)[0].week} · حصة ${T.lessons(r.u)[0].lesson}`,r.v.status,fmt(r.u.target),btn('edit:'+p.id+':'+r.student,'تخصيص','link')+btn('record:'+p.id+':'+r.student,'متابعة','link')+btn('linked:'+p.id+':'+r.student,'أنشطة الخطة','link')]))+'</article>').join('')||'<p class="muted">لا توجد خطط محفوظة ضمن الاختيار. ابدأ من مجموعة مقترحة أو من درجة طالب.</p>')}
+function saved(list){const ps=uniq(list.map(x=>x.p));return panel('الخطط المحفوظة · '+ps.length,ps.map(p=>`<article class="item"><div class="between"><h3>${p.base.domain} ${chip(p.base.kind)} · ${p.members.length} ${p.members.length===1?'طالب':'طلاب'}</h3><div class="line">${cycleControls(p)}${btn('edit:'+p.id,'تعديل الخطة')}${btn('printPlan:'+p.id,'معاينة')}${btn('again:'+p.id,'دورة جديدة')}</div></div><p>${e(p.base.goal)} · ${e(p.base.teacher)}</p><small>${e(p.base.start)} — ${e(p.base.end||'مفتوحة')} · الحصص: ${p.base.slots.length}</small>`+table(['الطالب','الموعد الأول','التنفيذ','الهدف',''],list.filter(x=>x.p===p).map(r=>[e(r.name),`أسبوع ${T.lessons(r.u)[0].week} · حصة ${T.lessons(r.u)[0].lesson}`,r.v.status,fmt(r.u.target),btn('edit:'+p.id+':'+r.student,'تخصيص','link')+btn('record:'+p.id+':'+r.student,'متابعة','link')+btn('linked:'+p.id+':'+r.student,'أنشطة الخطة','link')]))+'</article>').join('')||'<p class="muted">لا توجد خطط محفوظة ضمن الاختيار. ابدأ من مجموعة مقترحة أو من درجة طالب.</p>')}
 function verify(id,i){const domain=D[i],r=T.rows(S,w.checks,true).find(x=>x.student===id&&x.domain===domain),sci=r.hold;
  modal('توثيق التشخيص',`<p>${e(r.name)} · ${domain} · الدرجة الأصلية ${fmt(r.raw)}</p>${sci?'<div class="note">الأصفار تشمل فروع العلوم الأربعة. التأكيد أو غياب المشاركة يخص المادة كاملة، والقياس البديل يخص المجال المعروض فقط.</div>':''}<div class="fields">${sel('action','القرار',{replace:'قياس بديل لهذا المجال',...(r.raw!=null?{confirm:'تأكيد صحة النتيجة الأصلية'}:{}),absent:'لا يوجد قياس صالح'},'',null)}${inp('value','الدرجة البديلة من 100')}${inp('date','التاريخ',today(),'date','required')}${inp('tool','الأداة أو مستند التحقق','','text','required')}</div>`+w.checks.filter(x=>x.student===id&&x.domain===domain).map(c=>`<p>${e(c.date)} · ${e(c.tool)} · ${fmt(c.value)}</p>`).join(''),o=>{const n=structuredClone(w);for(const x of T.rows(S,w.checks,true).filter(x=>x.student===id&&(x.domain===domain||sci&&x.hold&&o.action!=='replace'))){const value=o.action==='absent'?null:o.action==='confirm'?x.raw:T.measure(o.value);if(o.action==='replace'&&value==null)throw Error('أدخل نتيجة القياس');n.checks.push({student:id,domain:x.domain,value,date:o.date,tool:o.tool,action:o.action})}return commit(n)})}
 const slotHtml=(s,k)=>`<div data-slot="${k}" class="slots">${inp('week'+k,'الأسبوع',s.week,'number','min="1" required')}${inp('lesson'+k,'الحصة',s.lesson,'number','min="1" required')}${inp('minutes'+k,'الدقائق',s.minutes,'number','min="1" required')}${inp('date'+k,'تاريخ الحصة',s.date,'date')}</div>`;
-function editor(group,p=null,id='',again=false){if(!p&&!group.length)throw Error('لا توجد نتائج مطابقة');const create=!p||again,u=p?(id?T.view(p,id):structuredClone(p.base)):draft(group),members=p?p.members:group.map(r=>r.student),d=u.domain;
+function editor(group,p=null,id='',again=false){if(p?.base.closedOn&&!again)throw Error('أعد فتح الدورة قبل التعديل');if(!p&&group.length&&duplicate(group))return;if(!p&&!group.length)throw Error('لا توجد نتائج مطابقة');const create=!p||again,u=p?(id?T.view(p,id):structuredClone(p.base)):draft(group),members=p?p.members:group.map(r=>r.student),d=u.domain;
  if(again){u.kind='repeat';u.start=today();u.end='';u.baselines={};u.pre=Object.fromEntries(members.map(m=>{
  const v=T.result(w,p,m),source=v.post||v.pre;
  if(source){const {date,series,instrument,value}=source;u.baselines[m]={date,series,instrument,value}}
@@ -352,43 +404,288 @@ function editor(group,p=null,id='',again=false){if(!p&&!group.length)throw Error
  v.target=T.measure(o.target);if(v.target==null||!v.goal.trim()||!v.teacher.trim()||v.end&&v.start>v.end)throw Error('راجع الهدف والمعلم والتواريخ');v.qids=choices.filter(q=>o['q'+q.id]).map(q=>q.id);
  const keys=$$('#slots [data-slot]').map(x=>x.dataset.slot);if(!id)v.slots=keys;
  for(const k of keys)v['slot'+k]=T.slot(+o['week'+k],+o['lesson'+k],+o['minutes'+k],o['date'+k]);
- if(create){v.domain=d;v.pre=u.pre;if(again){v.previous=p.id;v.baselines=u.baselines}else{v.baselines={};for(const m of members){const c=w.checks.findLast(x=>x.student===m&&x.domain===d);if(c?.action==='replace')v.baselines[m]={date:c.date,instrument:c.tool,series:'A',value:c.value}}}n.plans.unshift(T.plan(members,v))}
+ if(create){if(o.draftOnly)v.draftOnly=true;v.domain=d;v.pre=u.pre;if(again){v.previous=p.id;v.baselines=u.baselines}else{v.baselines={};for(const m of members){const c=T.latest(w.checks,{student:m,domain:d});if(c?.action==='replace')v.baselines[m]={date:c.date,instrument:c.tool,series:'A',value:c.value}}}n.plans.unshift(T.plan(members,v))}
  else{if(!id&&members.length>1&&!confirm(`تعديل خطة ${members.length} طلاب؟ ستبقى التخصيصات الفردية والنتائج محفوظة.`))return false;
  if(id)for(const k of Object.keys(v))if(JSON.stringify(v[k])===JSON.stringify(u[k]))delete v[k];n.plans[n.plans.findIndex(x=>x.id===p.id)]=T.patchPlan(p,id||null,v)}
  await commit(n);say(create?'أُضيفت الخطة إلى سجل المتابعة':'تم تحديث الخطة');if(create){tab=7;f={subject:T.subject(d),domain:d}}
- },create?'حفظ الخطة':'حفظ التعديل')}
-function record(p,id){const v=T.result(w,p,id),u=T.view(p,id),slots=T.lessons(u),initial=slots.find(s=>!v.events.some(x=>x.slot===s.id&&x.done))||slots[0];
+ },create?'حفظ الخطة':'حفظ التعديل');arrangeEditor(create,id,u)}
+function record(p,id){if(!editableCycle(p))return;const v=T.result(w,p,id),u=T.view(p,id),slots=T.lessons(u),initial=slots.find(s=>!v.events.some(x=>x.slot===s.id&&x.done))||slots[0];
  function fields(k){const a=v.events.find(x=>x.slot===k)||{};return `<div class="fields">${inp('when','تاريخ التنفيذ',a.when||slots.find(x=>x.id===k).date||today(),'date','required')}${sel('attendance','الحضور',['لم يسجل','حاضر','غائب','بعذر'],a.attendance||'لم يسجل',null)}${check('done','نُفّذت الحصة',a.done)}${area('proof','الشاهد والملاحظات',a.proof)}</div>`}
- modal('المتابعة · '+e(names[id]),`<h3>${u.domain} · قبلي ${fmt(v.a)} · بعدي ${fmt(v.b)}</h3>${sel('slot','اختر الحصة',Object.fromEntries(slots.map((s,i)=>[s.id,`${i+1} — الأسبوع ${s.week}، الحصة ${s.lesson} · ${s.minutes} دقيقة`])),initial.id,null)}<div id="attendance">${fields(initial.id)}</div><hr><h3>إضافة قياس مؤرخ (اختياري)</h3><div class="fields">${sel('type','نوع القياس',{post:'بعدي',pre:'قبلي'},'post',null)}${inp('value','الدرجة من 100')}${inp('date','تاريخ القياس',today(),'date','required')}${inp('instrument','أداة القياس',u.tool)}${inp('series','رمز تكافؤ الاختبار',v.pre?.series||'A')}</div><small>يُقارَن آخر قياس بعدي له رمز القبلي نفسه، ولا يسبقه في التاريخ. رمز القياس الأصلي A.</small>${v.pre?`<p>مرجع المقارنة: ${e(v.pre.date)} · ${e(v.pre.instrument)} · ${e(v.pre.series)}</p>`:''}${v.ms.length?table(['القياس','الدرجة','التاريخ','الأداة','الرمز'],v.ms.map(m=>[m.type==='pre'?'قبلي':'بعدي',fmt(m.value),e(m.date),e(m.instrument),e(m.series)])):''}`,async o=>{
- const n=structuredClone(w),value=T.measure(o.value),scope={cycle:p.id,student:id};if(o.done&&['غائب','بعذر'].includes(o.attendance))throw Error('لا يمكن إكمال الحصة لطالب غائب');
- n.events=n.events.filter(x=>!(x.student===id&&x.cycle===p.id&&x.slot===o.slot));if(o.done||o.proof||o.attendance!=='لم يسجل')n.events.push({...scope,slot:o.slot,attendance:o.attendance,when:o.when,proof:o.proof,done:!!o.done});
+ modal('المتابعة · '+e(names[id]),`<h3>${u.domain} · قبلي ${fmt(v.a)} · بعدي ${fmt(v.b)}</h3>${sel('slot','اختر الحصة',Object.fromEntries(slots.map((s,i)=>[s.id,`${i+1} — الأسبوع ${s.week}، الحصة ${s.lesson} · ${s.minutes} دقيقة`])),initial.id,null)}<div id="attendance">${fields(initial.id)}</div><hr><h3>إضافة قياس مؤرخ (اختياري)</h3><div class="fields">${sel('type','نوع القياس',{post:'بعدي',pre:'قبلي'},'post',null)}${inp('value','الدرجة من 100')}${inp('date','تاريخ القياس',today(),'date','required')}${inp('instrument','أداة القياس',u.tool)}${inp('series','رمز تكافؤ الاختبار',v.pre?.series||'A')}</div><small>يُقارَن آخر قياس بعدي له رمز القبلي نفسه، ولا يسبقه في التاريخ. رمز القياس الأصلي A.</small>${v.pre?`<p>مرجع المقارنة: ${e(v.pre.date)} · ${e(v.pre.instrument)} · ${e(v.pre.series)}</p>`:''}${v.ms.length?table(['القياس','الدرجة','التاريخ','الأداة','الرمز'],v.ms.map(m=>[modes[m.stage||m.type]||'بعدي',fmt(m.value),e(m.date),e(m.instrument),e(m.series)])):''}`,async o=>{
+ const n=structuredClone(w),value=T.measure(o.value),scope={cycle:p.id,student:id};if(o.done&&o.attendance!=='حاضر')throw Error('اختر حاضرًا قبل اعتماد التنفيذ');
+ const prior=n.events.find(x=>x.student===id&&x.cycle===p.id&&x.slot===o.slot);if(prior)(n.settings.attendanceHistory??=[]).push(prior);n.events=n.events.filter(x=>!(x.student===id&&x.cycle===p.id&&x.slot===o.slot));if(o.done||o.proof||o.attendance!=='لم يسجل')n.events.push({...scope,slot:o.slot,attendance:o.attendance,when:o.when,proof:o.proof,done:!!o.done});
  if(value!=null){if(!o.instrument.trim()||!o.series.trim())throw Error('حدد أداة القياس ورمز التكافؤ');n.measures.push({...scope,domain:u.domain,type:o.type,value,series:o.series.trim(),instrument:o.instrument.trim(),date:o.date})}
  await commit(n);say('حُدّث سجل المتابعة')},'حفظ المتابعة');$('#dialog [name=slot]').onchange=x=>$('#attendance').innerHTML=fields(x.target.value)}
 const delta=n=>n==null?'غير مكتمل':`<bdi>${n>0?'+':''}${n}</bdi>`;
-function follow(){const list=live.filter(r=>!selected.size||selected.has(r.student)),s=T.summary(list.map(r=>[r.v.a,r.v.b]));return panel('سجل التنفيذ وقياس الأثر',`<div class="line"><b>متوسط التغير: ${delta(s.mean)} نقطة</b><small>الأزواج المكتملة: ${s.n} من ${list.length} · يحتسب كل مسار في دورته.</small></div><hr>`+(live.length?table(['الطالب','المجال','الحصص','الحالة','قبلي','بعدي','التغير','القرار','الهدف',''],live.map(({student:id,name,p,u,v})=>[tick(id)+e(name),u.domain,v.n+'/'+u.slots.length,v.status,fmt(v.a),fmt(v.b),delta(v.delta),decision(v),fmt(u.target)+(v.met==null?'':v.met?' ✓':' — لم يتحقق'),btn('record:'+p.id+':'+id,'تسجيل','primary')])):empty('لا توجد خطط محفوظة في النطاق.')),
+function follow(){const list=current(),s=T.summary(list.map(r=>[r.v.a,r.v.b]));return panel('الرصد الجماعي',groupActions(list)||'<p>ابدأ بتشخيص الطلاب أو أنشئ خطة من احتياجاتهم.</p>',btn('batch','تشخيص جماعي','primary'))+panel('سجل التنفيذ وقياس الأثر',`<div class="line"><b>متوسط التغير: ${delta(s.mean)} نقطة</b><small>الأزواج المكتملة: ${s.n} من ${list.length} · يحتسب كل مسار في دورته.</small></div><hr>`+(live.length?table(['الطالب','المجال','الحصص','الحالة','قبلي','بعدي','التغير','القرار','الهدف',''],live.map(({student:id,name,p,u,v})=>[tick(id)+e(name),u.domain,v.n+'/'+u.slots.length,detailStatus({v,p,u}),fmt(v.a),fmt(v.b),delta(v.delta),decision(v),fmt(u.target)+(v.met==null?'':v.met?' ✓':' — لم يتحقق'),btn('record:'+p.id+':'+id,'تسجيل','primary')]),'register'):empty('لا توجد خطط محفوظة في النطاق.')),
  btn('xlsx',selected.size?'تصدير المحدد إلى Excel':'تصدير إلى Excel','',list.length?'':'disabled')+btn('go:2','إعداد خطة'))+saved(list)}
-function render(){collect();$('#title').textContent=tabs[tab];$('#nav').innerHTML=tabs.map((x,i)=>btn('go:'+i,icon(i)+x,i===tab?'active':'',i===tab?'aria-current="page"':'')).join('');$('#tools').innerHTML=btn('theme',icon(10),'','aria-label="تبديل المظهر"')+btn('backup',icon(9)+' النسخ والنقل')+btn('print',icon(8)+' الطباعة')+btn('draft',icon(11)+' خطة جديدة','primary');$('#filters').innerHTML=filters();if($('#more'))$('#more').ontoggle=x=>wide=x.target.open;
- $('#content').innerHTML=[dashboard,matrix,grouping,individual,grouping,activities,grouping,follow,()=>T.center(api())][tab]();}
-function api(){return {e,fmt,avg,uniq,delta,decision,btn,chip,sel,check,table,panel,empty,download,person,questions,qhtml,staff,rows,live,visible,selected,active,chosen,w,f,tab,K,draft,scopeRows,all:T.rows(S,w.checks,true).filter(r=>D.indexOf(r.domain)<6||r.score!=null),today}}
+// Bound to the existing portal closure by the two builders. Use only scoped IDs, never table positions.
+const modes={pre:'قبلي',mid:'مرحلي',post:'بعدي',repeat:'إعادة قياس'};
+const current=()=>live.filter(x=>!selected.size||selected.has(x.student));
+const classButtons=p=>p.base.draftOnly||p.base.closedOn?cycleControls(p):btn('mark:post:'+p.id,'رصد الدرجات','primary')+btn('mark:lesson:'+p.id,'تسجيل الحصة');
+function groupActions(list){return uniq(list.map(r=>r.p)).map(p=>`<div class="between course"><div><b>${p.base.domain} · ${chip(p.base.kind)} ${p.base.closedOn?'· مغلقة':p.base.draftOnly?'· مسودة':''}</b><small>${e(p.base.start)} · ${list.filter(x=>x.p===p).length} من ${p.members.length} في النطاق</small></div><div class="line">${classButtons(p)}</div></div>`).join('')}
+function batch(kind='diagnose',p=null,slot='',one=''){
+ if(p&&!editableCycle(p))return;
+ const lesson=kind==='lesson',ds=f.domain?[f.domain]:listD(),chosenDomain=p?.base.domain||ds[0];
+ const allowed=()=>T.select(T.rows(S,w.checks,true),{...f,kind:'',domains:ds,students:f.who?[f.who]:[],band:bands[f.range]}).filter(x=>(!selected.size||selected.has(x.student))&&(!f.kind||x.kind===f.kind)&&(!(f.cog||f.from||f.to||f.status)||live.some(t=>t.student===x.student&&t.domain===x.domain)));
+ const source=p?current().filter(x=>x.p===p&&(!one||x.student===one)):allowed();
+ const dateField=inp('on',lesson?'تاريخ الحصة':'تاريخ القياس',today(),'date','required');
+ if(!source.length)throw Error('لا يوجد طلاب ضمن التحديد. راجع الفلاتر أو امسحها.');
+ const slots=lesson?T.lessons(p.base):[];
+ let nextOnly=false,focusIndex=0;
+ let activeSlot=slot||slots[0]?.id,domain=chosenDomain,group=[],dirty=false,changeDate=false;
+ const header=lesson?sel('lessonSlot','الحصة',Object.fromEntries(slots.map((s,i)=>[s.id,`${i+1} · الأسبوع ${s.week}، الحصة ${s.lesson}`])),activeSlot,null):
+ `${p?'':sel('unit','المجال المراد رصده',ds,chosenDomain,null)}${sel('stage','القياس',p?modes:{diagnose:'تشخيص أولي',extra:'تشخيص تكميلي'},kind,null)}${inp('maximum','الدرجة العظمى','100','text','required inputmode="decimal"')}${inp('instrument','أداة القياس',p?.base.tool||'اختبار تشخيصي','text','required maxlength="160"')}`;
+ modal(lesson?'تنفيذ حصة · '+domain:p?'رصد درجات الخطة · '+domain:'رصد التشخيص الجماعي',`<div class="fields registerFields">${header}${dateField}</div>
+ ${lesson?`<small id="datePolicy"></small><div class="line"><button type="button" id="present">تحضير الجميع</button><button type="button" id="complete">تنفيذ للحاضرين</button></div>`:`<p class="hint">الصق عمودًا من Excel بترتيب الطلاب. الفراغ لا يغيّر الدرجة، والغياب ليس صفرًا.${p?' ستُستخدم سلسلة القياس القبلي لكل طالب.':''}</p>`}
+ <div class="between rosterProgress"><b id="filled" aria-live="polite"></b><progress id="fillBar"></progress></div><div id="roster"></div>`,async o=>{
+  if(!group.length)throw Error('لا يوجد طلاب للرصد');const n=structuredClone(w);let count=0;const individual=nextOnly,savingIndex=focusIndex;nextOnly=false;
+  if(!lesson&&!o.instrument.trim())throw Error('أدخل أداة القياس');
+  for(const [i,line] of $$('#roster .rosterRow').entries()){
+   if(line.dataset.saved||individual&&i!==savingIndex)continue;
+   const r=group[i],student=r.student,cycle=p?.id||'',date=o.on;
+   if(lesson){
+    const attendance=line.querySelector('select').value,done=line.querySelector('[data-done]').checked,proof=line.querySelector('[data-proof]').value;
+    if(line.dataset.changed!=='1')continue;
+    if(done&&attendance!=='حاضر')throw Error('لا يمكن اعتماد تنفيذ دون حضور');
+    const prior=n.events.find(x=>x.cycle===cycle&&x.student===student&&x.slot===activeSlot);
+    if(prior){(n.settings.attendanceHistory??=[]).push(prior);n.events.splice(n.events.indexOf(prior),1)}
+    if(attendance!=='لم يسجل'||proof.trim())n.events.push({student,cycle,when:changeDate?date:(prior?.when||date),slot:activeSlot,attendance,done,proof});count++;continue
+   }
+   const missing=line.querySelector('[data-absent]').checked,raw=line.querySelector('[data-grade]').value;
+   if(!missing&&!raw.trim())continue;
+   const meta={student,domain,cycle,date,stage:o.stage,instrument:o.instrument.trim(),series:r.v?.pre?.series||'A'};
+   if(missing){(n.settings.missed??=[]).push(meta);count++;continue}
+   let value;try{value=T.percent(raw,o.maximum)}catch(ex){line.querySelector('[data-grade]').focus();throw Error(r.name+' · '+ex.message)}
+   const m={...meta,value,raw:raw.trim(),maximum:o.maximum.trim()};
+   if(!p)n.checks.push({...m,action:'replace',tool:m.instrument});
+   else if(o.stage==='mid')(n.settings.interim??=[]).push(m);
+   else n.measures.push({...m,type:o.stage==='pre'?'pre':'post'});
+   count++;
+  }
+  if(!count)throw Error(lesson?'لم تُغيّر أي سجل حضور':'أدخل درجة أو حدّد الغياب');
+  await commit(n);if(unsafe)throw Error('لم يكتمل الحفظ. صدّر السجل قبل مغادرة الصفحة.');
+  if(individual){const line=$$('#roster .rosterRow')[savingIndex];line.dataset.saved='1';line.querySelector('[data-grade]').value='';line.querySelector('[data-absent]').checked=false;line.querySelector('small').textContent='حُفظ · '+line.querySelector('output').textContent;$('#err').hidden=true;refresh();
+   const remaining=$$('#roster .rosterRow').filter(x=>!x.dataset.saved);if(remaining.length){const next=remaining.find(x=>$$('#roster .rosterRow').indexOf(x)>savingIndex)||remaining[0];next.querySelector('input:enabled').focus();return false}
+  }
+  say('تم تحديث '+count+' من سجلات الطلاب');
+ },lesson?'حفظ الحصة':'حفظ الدرجات');
+ const dialog=$('#dialog'),form=dialog.querySelector('form'),fields=form.elements;
+ const refresh=()=>{
+  let total=0;
+  $$('#roster .rosterRow').forEach((line,i)=>{
+   if(line.dataset.saved){line.querySelector('[data-grade]').disabled=false;total++;return}if(lesson){if(line.querySelector('select').value!=='لم يسجل')total++;return}
+   const input=line.querySelector('[data-grade]'),absent=line.querySelector('[data-absent]').checked,info=line.querySelector('output');input.disabled=absent;
+   input.removeAttribute('aria-invalid');if(absent){info.textContent='غائب';total++;return}
+   try{const score=T.percent(input.value,fields.maximum.value),r=group[i],a=p?r.v.a:r.hold?null:r.score;
+    info.textContent=score===null?'—':fmt(score)+(a==null||fields.stage.value==='pre'?'':` · ${score>a?'+':''}${+(score-a).toFixed(2)} نقطة`);if(score!==null)total++
+   }catch(ex){info.textContent=ex.message;input.setAttribute('aria-invalid','true')}
+  });$('#filled').textContent=`الرصد: ${total} من ${group.length} · المتبقي ${group.length-total}`;$('#fillBar').max=group.length||1;$('#fillBar').value=total;
+ };
+ function populate(){
+  group=source.filter(x=>x.domain===domain);dirty=false;focusIndex=0;
+  if(lesson){
+   const dates=uniq(group.flatMap(r=>r.v.events.filter(ev=>ev.slot===activeSlot).map(ev=>ev.when)));
+   fields.on.value=dates.length===1?dates[0]:slots.find(s=>s.id===activeSlot)?.date||today();changeDate=false;
+   $('#datePolicy').textContent=dates.length?'يحتفظ كل طالب بتاريخ حصته ما لم تغيّر التاريخ أعلاه.':'التاريخ للسجلات الجديدة.';
+   fields.on.oninput=()=>{changeDate=true;$('#datePolicy').textContent='سيُطبّق التاريخ الجديد على الصفوف التي تعدّلها فقط.'};
+  }
+  $('#roster').innerHTML=group.map(({name,student,score,hold,v},i)=>{
+   const a=lesson?v.events.find(x=>x.slot===activeSlot):null;
+   const controls=lesson?`<select aria-label="حضور ${e(name)}">${options(['لم يسجل','حاضر','غائب','بعذر'],a?.attendance||'لم يسجل')}</select><label><input type="checkbox" data-done ${a?.done?'checked':''}> نُفّذت</label><input data-proof aria-label="ملاحظة ${e(name)}" value="${e(a?.proof)}" maxlength="500" placeholder="الشاهد أو الملاحظة">`:
+    `<input data-grade inputmode="decimal" enterkeyhint="next" autocomplete="off" maxlength="12" aria-label="درجة ${e(name)}" placeholder="—"><label><input type="checkbox" data-absent> غائب</label><output>—</output>`;
+   return `<div class="rosterRow"><div><b>${i+1}. ${e(name)}</b><small>${lesson?e(a?.when||'لم يرصد'):p?'قبلي '+fmt(v.a)+' · بعدي '+fmt(v.b):'التشخيص '+(hold?'معلّق':fmt(score))}</small></div>${controls}</div>`
+  }).join('')||'<p>لا يوجد طلاب لهذا المجال ضمن التصفية.</p>';if(lesson)$$('.rosterRow').forEach(toggle);refresh()
+ }
+ populate();
+ const body=$('#roster');
+ if(!lesson){form.querySelector('.actions').insertAdjacentHTML('afterbegin','<button type="button" id="saveNext">حفظ والتالي</button>');
+  body.onfocusin=ev=>{const line=ev.target.closest('.rosterRow');if(line)focusIndex=[...body.children].indexOf(line)};
+  $('#saveNext').onclick=()=>{if(pending||!form.reportValidity())return;nextOnly=true;form.requestSubmit(form.querySelector('[type=submit]'))}
+ }
+ function toggle(line){const present=line.querySelector('select').value==='حاضر',box=line.querySelector('[data-done]');if(!present)box.checked=false;box.disabled=!present}
+ if(lesson){
+  $('#present').onclick=()=>{for(const line of $$('.rosterRow')){const s=line.querySelector('select');if(s.value==='لم يسجل'){s.value='حاضر';line.dataset.changed='1';toggle(line);dirty=true}}refresh()};
+  $('#complete').onclick=()=>{for(const line of $$('.rosterRow'))if(line.querySelector('select').value==='حاضر'){line.querySelector('[data-done]').checked=true;line.dataset.changed='1';dirty=true}refresh()};
+ }
+ form.addEventListener('input',ev=>{const line=ev.target.closest('.rosterRow');if(line){delete line.dataset.saved;dirty=true;line.dataset.changed='1';if(lesson&&ev.target.matches('select'))toggle(line)}refresh()});
+ const changeScope=lesson?fields.lessonSlot:fields.unit;
+ if(changeScope)changeScope.onchange=()=>{if(dirty&&!confirm('تغيير النطاق يلغي الإدخال غير المحفوظ. متابعة؟')){changeScope.value=lesson?activeSlot:domain;return}if(lesson)activeSlot=changeScope.value;else domain=changeScope.value;populate()};
+ body.onkeydown=ev=>{if(ev.key!=='Enter'||!ev.target.matches('[data-grade]'))return;ev.preventDefault();const inputs=$$('[data-grade]:enabled');(inputs[inputs.indexOf(ev.target)+1]||form.querySelector('[type=submit]')).focus()};
+ body.onpaste=ev=>{if(!ev.target.matches('[data-grade]'))return;const vals=ev.clipboardData.getData('text').replace(/\r/g,'').replace(/\n$/,'').split('\n');if(vals.length===1&&!vals[0].includes('\t'))return;ev.preventDefault();const inputs=$$('[data-grade]'),i=inputs.indexOf(ev.target);
+ if(vals.length+i>inputs.length||vals.some((v,j)=>v.includes('\t')||inputs[i+j].disabled||v.length>12))return warn(Error('الصق عمودًا واحدًا ضمن عدد الطلاب دون صفوف غياب محدّدة.'));
+ vals.forEach((v,j)=>{inputs[i+j].value=v.trim();delete inputs[i+j].closest('.rosterRow').dataset.saved});dirty=true;refresh()};
+}
+
+
+let workspace='',filterOpen=false;
+try{workspace=localStorage.getItem('tk-area')||''}catch{}
+if(subjects.includes(workspace))f.subject=workspace;else workspace='';
+function navUi(){
+ const sections=[['الرئيسية',0],['الطلاب',3,1,4],['الخطط',2,6],['الرصد',7],['بنك الأنشطة',5],['التقارير',8]];
+ const mobile={0:'الرئيسية',3:'الطلاب',2:'الخطط',7:'الرصد'};
+ return sections.map(([title,...items])=>`<div class="navGroup"><small>${title}</small>`+items.map(i=>btn('go:'+i,icon(i)+`<span class="wideLabel">${tabs[i]}</span><span class="touchLabel">${mobile[i]||''}</span>`,(i===tab?'active ':'')+(mobile[i]?'dock':'sub'),`aria-label="${tabs[i]}" `+(i===tab?'aria-current="page"':''))).join('')+'</div>').join('')+btn('extras',icon(4)+'المزيد','dock extras '+(!mobile[tab]?'active':''));
+}
+function menuUi(){
+ modal('المزيد',`<div class="grid otherLinks">${[1,4,5,6,8].map(i=>btn('go:'+i,icon(i)+tabs[i])).join('')+btn('backup','النسخ والنقل')+btn('theme','تبديل المظهر')+btn('print','طباعة النطاق')+btn('draft','خطة جديدة')}</div>`);
+}
+function formatTeacher(){
+ const area=$('#area');if(!area){const b=document.createElement('div');b.id='area';b.innerHTML=sel('classroom','مساحة العرض',Object.fromEntries(subjects.map(sub=>[sub,sub+' · '+staff.teachers[sub]])),workspace,'الإدارة · '+staff.principal);$('#nav').before(b);
+ b.querySelector('select').onchange=x=>{workspace=x.target.value;try{localStorage.setItem('tk-area',workspace)}catch{} f={subject:workspace};selected.clear();chosen.clear();active='';tab=0;filterOpen=false;render()}}
+ const filter=$('#filters');filter.classList.toggle('expanded',filterOpen);
+ const label=[f.subject,f.domain,K[f.kind],f.who&&names[f.who],f.range,f.cog,f.query,f.status,f.from,f.to,selected.size?'المحدد: '+selected.size:''].filter(Boolean).join(' · ');
+ filter.insertAdjacentHTML('afterbegin',`<button type="button" class="toggleFilters" aria-expanded="${filterOpen}">${filterOpen?'إغلاق التصفية':'تصفية النتائج'}<span>${e(label||'الكل')}</span></button>`);
+ filter.querySelector('.toggleFilters').onclick=x=>{filterOpen=!filterOpen;filter.classList.toggle('expanded',filterOpen);x.currentTarget.firstChild.textContent=filterOpen?'إغلاق التصفية':'تصفية النتائج';x.currentTarget.setAttribute('aria-expanded',String(filterOpen))};
+ for(const table of $$('#content table:not(.heat)')){const labels=[...table.querySelectorAll('th')].map(t=>t.textContent);table.classList.add('responsive');for(const row of table.tBodies[0]?.rows||[])Array.from(row.cells).forEach((c,i)=>{if(labels[i])c.dataset.heading=labels[i]})}
+ const bar=$('#syncbar');if(bar&&!$('#showSync')){const b=document.createElement('button');b.id='showSync';b.textContent='خيارات';b.setAttribute('aria-expanded','false');b.onclick=()=>b.setAttribute('aria-expanded',String(bar.classList.toggle('opened')));bar.prepend(b)}
+}
+
+// Keep diagnoses and observations separate: never silently promote a post-test into a baseline.
+function cycleControls(p){return p.base.draftOnly?btn('approveCycle:'+p.id,'اعتماد المسودة','primary'):p.base.closedOn?btn('reopenCycle:'+p.id,'إعادة فتح الدورة'):btn('closeCycle:'+p.id,'إغلاق الدورة','link')}
+function editableCycle(p){if(!p||p.base.closedOn||p.base.draftOnly){say(p?.base.draftOnly?'اعتمد المسودة من الخطط المحفوظة أولًا':'أعد فتح الدورة من الخطط المحفوظة أولًا');return false}return true}
+async function cycleChange(action,p){
+ const n=structuredClone(w),base=n.plans.find(x=>x.id===p.id).base;
+ if(!confirm(`سيشمل الإجراء جميع أعضاء الخطة (${p.members.length}) ولن يحذف الدرجات أو يحوّل عدم التنفيذ إلى نجاح. متابعة؟`))return;
+ if(action==='closeCycle')base.closedOn=today();else if(action==='reopenCycle')delete base.closedOn;else delete base.draftOnly;
+ await commit(n);render();say('حُدّثت حالة الخطة')
+}
+const detailStatus=({p,u,v})=>{
+ if(p.base.closedOn)return 'مغلقة';if(p.base.draftOnly)return 'مسودة';
+ if(v.b!=null&&!v.supported)return 'قياس دون تنفيذ موثّق';
+ if(v.n===u.slots.length)return v.b==null?'بانتظار القياس':v.met?'مكتملة بنجاح':'إعادة معالجة';
+ if(u.end&&u.end<today())return 'متأخرة';return v.events.length?'قيد التنفيذ':'مجدولة';
+};
+function interimScore({v,p,student}){return T.latest((w.settings.interim||[]).filter(x=>x.date>=(v.pre?.date||'')),{cycle:p.id,student,series:v.pre?.series||'A'})?.value??null}
+function historyRows(id,domain,cycles=null){
+ const lines=[],add=(date,label,info)=>lines.push({date,label,info});
+ for(const m of w.checks.filter(m=>m.student===id&&m.domain===domain))add(m.date,m.stage==='extra'?'تشخيص تكميلي':'تشخيص',fmt(m.value)+' · '+m.tool);
+ for(const m of w.settings.missed||[])if(m.student===id&&m.domain===domain&&(!cycles||!m.cycle||cycles.has(m.cycle)))add(m.date,'غياب عن القياس',m.instrument);
+ for(const p of w.plans.filter(p=>p.members.includes(id)&&p.base.domain===domain&&(!cycles||cycles.has(p.id)))){
+  const u=T.view(p,id),v=T.result(w,p,id);add(u.start,p.base.draftOnly?'مسودة':'بداية الخطة',K[u.kind]+' · '+u.teacher+' · قبلي '+fmt(v.a));
+  if(p.base.closedOn)add(p.base.closedOn,'إغلاق الدورة',u.teacher);
+  for(const a of v.events)add(a.when,'الحصة '+(u.slots.indexOf(a.slot)+1),a.attendance+' · '+(a.done?'نُفّذت':'لم تنفذ')+' '+a.proof);
+  for(const m of [...v.ms,...(w.settings.interim||[]).filter(x=>x.student===id&&x.cycle===p.id)])add(m.date,modes[m.stage||m.type],fmt(m.value)+(m.maximum?' ('+m.raw+' / '+m.maximum+')':'')+' · '+m.instrument+' · '+m.series);
+ }
+ return lines.reverse().sort((a,b)=>b.date.localeCompare(a.date));
+}
+function growth(r){
+ const id=r.student,d=r.domain,records=live.filter(t=>t.student===id&&t.domain===d),h=historyRows(id,d);
+ if(!records.length&&!h.length)return '';
+ const history=`<details class="timeline"><summary>السجل الزمني · ${h.length}</summary>${h.map(x=>`<div><time>${e(x.date)}</time> <b>${e(x.label)}</b><p>${e(x.info)}</p></div>`).join('')}</details>`;
+ return records.map(({v,p,u},i)=>{
+  const mid=interimScore({v,p,student:id});
+  return `<div class="growth"><div class="between"><b>${i?'دورة سابقة':'أحدث خطة'} · ${e(u.start)}</b><span>${detailStatus({p,v,u})}</span></div><div class="metrics">${[['القبلي',fmt(v.a)],['المرحلي',fmt(mid)],['البعدي',fmt(v.b)],['التغيّر بالنقاط',delta(v.delta)],['المستهدف',fmt(u.target)],['التنفيذ',v.n+' / '+u.slots.length]].map(([k,t])=>`<div><small>${k}</small><b>${t}</b></div>`).join('')}</div><div class="line">${btn('record:'+p.id+':'+id,'رصد ومتابعة','primary')+btn('edit:'+p.id+':'+id,'تخصيص الخطة')+btn('linked:'+p.id+':'+id,'نشاط مرتبط')}</div></div>`
+ }).join('')+history
+}
+function studentStrip(id){
+ const rs=live.filter(t=>t.student===id),dates=uniq(rows.filter(x=>x.student===id).flatMap(x=>historyRows(id,x.domain).filter(t=>t.label!=='بداية الخطة').map(t=>t.date))).sort();
+ const done=rs.filter(x=>detailStatus(x)==='مكتملة بنجاح').length;
+ return `<div class="strip">الخطط في النطاق: ${rs.length} · مكتملة بنجاح: ${done} · آخر متابعة: ${e(dates.at(-1)||'—')}</div>`;
+}
+const tasks={due:'حصص اليوم',check:'بانتظار التشخيص',measure:'بانتظار القياس',late:'خطط متأخرة',success:'حققوا المستهدف',review:'إعادة المعالجة'};
+function pendingTasks(key){
+ if(key==='check')return scopeRows().filter(r=>r.hold||r.score==null);
+ return current().filter(({v,u,p})=>{
+  const status=detailStatus({u,v,p});if(p.base.draftOnly||p.base.closedOn&&key!=='success')return false;return key==='due'?T.lessons(u).some(l=>l.date===today()&&!v.events.some(x=>x.slot===l.id&&x.done)):
+   key==='late'?status==='متأخرة':key==='measure'?status==='بانتظار القياس':key==='review'?status==='إعادة معالجة':v.met===true
+ })
+}
+function openTasks(k){
+ const list=pendingTasks(k);modal(tasks[k],list.map(r=>`<div class="between course"><div><b>${e(r.name)}</b><small>${r.domain}${r.v?' · '+detailStatus(r):''}</small></div>${r.p?btn('record:'+r.p.id+':'+r.student,'متابعة'):verifyBtn(r)}</div>`).join('')||'<p>لا توجد حالات مطابقة.</p>');
+}
+function overview(){
+ const all=current().filter(r=>!r.p.base.draftOnly),pairs=all.filter(r=>r.v.delta!=null),n=pairs.length;
+ const pct=(i,m)=>m?fmt(i*100/m):'—',total=all.reduce((s,r)=>s+r.u.slots.length,0),done=all.reduce((s,r)=>s+r.v.n,0),mean=k=>avg(pairs.map(r=>r.v[k]));
+ const numbers=[['القبلي',fmt(mean('a'))],['البعدي',fmt(mean('b'))],['التغيّر بالنقاط',n?delta(T.summary(pairs.map(r=>[r.v.a,r.v.b])).mean):'—'],['الإتقان ≥ 65٪',pct(pairs.filter(r=>r.v.mastered).length,n)],['تنفيذ الحصص',pct(done,total)]];
+ const by=D.map(d=>[d,pairs.filter(r=>r.domain===d)]).filter(([,rs])=>rs.length);
+ return `<section class="panel mission"><div class="between"><h2>متابعة اليوم</h2><small>${today()} · ${uniq(scopeRows().map(r=>r.student)).length} طالبًا في النطاق</small></div><div class="taskGrid">${Object.entries(tasks).map(([k,t])=>{const list=pendingTasks(k);return btn('task:'+k,`<strong>${k==='success'?uniq(list.map(r=>r.student)).length:list.length}</strong><span>${t}</span>`,'task '+k,list.length?'':'disabled')}).join('')}</div><div class="line">${btn('batch','رصد جماعي','primary')+btn('go:7','فتح سجل المتابعة')+btn('go:3','بطاقات الطلاب')}</div></section>`+
+ panel('تقدّم الخطط',`<div class="metrics">${numbers.map(([k,t])=>`<div><small>${k}</small><b>${t}</b></div>`).join('')}</div><small>المقارنة تخص ${n} من ${all.length} مسار طالب في دورة. التنفيذ ${done} من ${total} حصص فردية. ${pairs.filter(x=>x.v.supported).length} مقارنة لها تنفيذ موثّق بين القياسين؛ لا يثبت التغيّر وحده أثر الخطة.</small>`+
+ (n?`<details><summary>القبلي والبعدي حسب المجال · ${by.length}</summary>${by.map(([d,rs])=>`<div class="compare"><b>${d}</b>${['a','b'].map((k,i)=>{const val=avg(rs.map(r=>r.v[k]));return `<div>${i?'بعدي':'قبلي'} <meter min="0" max="100" value="${val}"></meter> <bdi>${fmt(val)}</bdi></div>`}).join('')}</div>`).join('')}</details>`:'<p class="hint">تظهر المقارنة بعد تسجيل قياسين متكافئين في الدورة نفسها.</p>'))+`<h2 class="origin">التشخيص ونتائج المصدر</h2>`;
+}
+function continueSelected(p,ids){
+ const members=p.members.filter(id=>ids.includes(id));
+ if(!members.length)throw Error('لا يوجد أعضاء في النطاق المحدد');
+ return editor([],{...p,members},'',true)
+}
+function duplicate(group){
+ const ids=group.map(r=>r.student),d=group[0].domain;
+ const overlaps=w.plans.filter(p=>p.base.domain===d&&p.members.some(m=>ids.includes(m)));
+ if(!overlaps.length)return false;
+ const rest=group.filter(r=>!overlaps.some(p=>p.members.includes(r.student)));
+ modal('توجد خطة قائمة · '+d,`<p>لدى ${group.length-rest.length} من ${group.length} خطة سابقة في هذا المجال. لا تُستبدل نتائج الدورات السابقة.</p>`+
+ overlaps.map(p=>`<div class="item"><b>${e(p.base.start)} · ${p.members.length} طالب</b><p>${p.members.filter(m=>ids.includes(m)).map(m=>e(names[m])).join('، ')}</p><div class="line">${btn('edit:'+p.id,'فتح الخطة')}${btn('continue:'+p.id,'دورة جديدة للمشتركين')}</div></div>`).join('')+(rest.length?'<button type="button" id="remaining">إنشاء للباقين فقط · '+rest.length+'</button>':''));
+ if(rest.length)$('#remaining').onclick=()=>editor(rest);
+ $$('[data-act^="continue:"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const old=getPlan(b.dataset.act.split(':')[1]);continueSelected(old,ids)});return true;
+}
+function steps(form,header,g,advanced,draftBox,u){
+ const guide=document.createElement('div'),review=document.createElement('div');guide.className='guide';review.id='planPreview';review.hidden=true;
+ guide.innerHTML='<div class="between"><b id="guideLabel">الخطة السريعة</b><button type="button" id="guided">إعداد خطوة بخطوة</button></div>';
+ form.firstElementChild.after(guide);draftBox.before(review);
+ const action=form.querySelector('.actions'),submit=action.querySelector('[type=submit]');
+ action.insertAdjacentHTML('afterbegin','<button type="button" hidden id="guidePrev">السابق</button><button type="button" hidden class="primary" id="guideNext">التالي</button>');
+ const slots=form.querySelector('#slots'),questions=[...form.children].find(x=>x.tagName==='DETAILS'&&x!==advanced),people=form.querySelector('p:not(#err)');
+ const lessons=[slots,slots.previousElementSibling,...form.querySelectorAll('[data-act=addSlot],[data-act=repeatSlot]')];
+ const caption=['المستهدفون','التشخيص والمسار','الأهداف','التنفيذ والحصص','التقويم والأسئلة','المعاينة والاعتماد'];let stage=0;
+ const baseline=document.createElement('p');baseline.className='hint';baseline.hidden=true;header.after(baseline);
+ baseline.textContent=Object.entries(u.pre).map(([id,score])=>names[id]+' · '+fmt(score)).join('، ');
+ function display(step){stage=step;const guided=!!step,F=form.elements;
+  $('#guided').textContent=guided?'عرض النموذج كاملًا':'إعداد خطوة بخطوة';$('#guideLabel').textContent=guided?`${step} / 6 · ${caption[step-1]}`:'الخطة السريعة';
+  for(const hr of form.querySelectorAll('hr'))hr.hidden=guided;
+  people.hidden=guided&&step!==1;header.hidden=guided&&step!==2;baseline.hidden=step!==2;
+  for(const k of ['kind','teacher','start','end','target','concept','goal','strategy','tool','activity','notes','next']){
+   const where={teacher:1,kind:2,concept:2,goal:3,target:3,strategy:4,activity:4,start:4,end:4,tool:5,notes:6,next:6};F[k].closest('label').hidden=guided&&step!==where[k]
+  }
+  g.hidden=guided&&step>4;advanced.hidden=step===1;advanced.open=guided||innerWidth>800;advanced.querySelector('summary').hidden=guided;
+  for(const l of lessons)l.hidden=guided&&step!==4;questions.hidden=guided&&step!==5;draftBox.hidden=guided&&step!==6;
+  review.hidden=step!==6;if(step===6)review.innerHTML=`<b>${u.domain} · ${e(K[F.kind.value])}</b><p>${e(people.textContent)}</p><p>${e(F.teacher.value)} · الهدف ${e(F.target.value)}٪ · ${slots.children.length} حصص</p><p>${e(F.goal.value)}</p><p>${e(F.strategy.value)} · ${e(F.activity.value)}</p><p>${e(F.tool.value)} · ${questions.querySelectorAll('input:checked').length} أسئلة</p>`;
+  $('#guidePrev').hidden=step<2;$('#guideNext').hidden=!guided||step===6;submit.hidden=guided&&step!==6;form.closest('dialog').scrollTop=0;
+ }
+ $('#guided').onclick=()=>display(stage?0:1);$('#guidePrev').onclick=()=>display(stage-1);
+ $('#guideNext').onclick=()=>{for(const input of form.querySelectorAll('input,textarea,select'))if(input.offsetWidth&&!input.reportValidity())return;display(stage+1)};
+ form.addEventListener('keydown',x=>{if(x.key==='Enter'&&stage&&stage!==6&&x.target.tagName==='INPUT'){x.preventDefault();$('#guideNext').click()}});
+ form.addEventListener('invalid',x=>{if(stage&&!x.target.offsetWidth)display(0)},true);
+}
+
+function arrangeEditor(create,id,u){
+ const d=$('#dialog'),g=d.querySelector('.fields'),form=d.querySelector('form');d.classList.add('planner');
+ if(!create||id)return;
+ const templates={short:['علاج قصير','treat',1,65,'مثال محلول يعقبه تدريب مستقل'],intense:['علاج مكثف','treat',4,65,'نمذجة فردية وتدرّج في الصعوبة'],support:['تعزيز','support',2,80,'تطبيق مستقل مع مراجعة الأخطاء'],enrich:['إثراء','enrich',2,90,'استقصاء وتبرير حل بديل'],diagnose:['تشخيص تكميلي','diagnose',1,65,'تحديد نقطة البداية بأداة قصيرة'],again:['إعادة معالجة','treat',3,65,'تحليل الخطأ وتغيير التمثيل والتدريب'],repeat:['إعادة قياس','repeat',1,65,'قياس مكافئ للتحقق من بقاء التعلّم']};
+ const header=document.createElement('div');header.className='quick';header.innerHTML=sel('template','قالب سريع',Object.fromEntries(Object.entries(templates).map(([k,v])=>[k,v[0]])),'','تلقائي')+inp('count','عدد الحصص',1,'number','min="1" max="30"')+'<button type="button" id="prepare">توليد الخطة</button>';g.before(header);const draftBox=document.createElement('div');draftBox.innerHTML=check('draftOnly','حفظ كمسودة قبل اعتماد التنفيذ');form.querySelector('.actions').before(draftBox);
+ const advanced=document.createElement('details');advanced.className='extraFields';advanced.open=innerWidth>800;advanced.innerHTML='<summary>التفاصيل التربوية · الهدف والاستراتيجية والأنشطة</summary><div class="fields"></div>';g.after(advanced);
+ for(const k of ['concept','goal','strategy','tool','activity','notes','next'])advanced.lastChild.append(form.elements[k].closest('label'));
+ steps(form,header,g,advanced,draftBox,u);const F=form.elements;F.template.onchange=()=>{F.count.value=templates[F.template.value]?.[2]||1};
+ $('#prepare').onclick=()=>{const count=Number(F.count.value);if(!Number.isInteger(count)||count<1||count>30)return warn(Error('اختر من حصة إلى 30 حصة'));
+ const preset=templates[F.template.value];if(!confirm('إعادة إعداد جدول الحصص'+(preset?' والهدف والاستراتيجية':'')+'؟'))return;
+ if(preset){const [title,k,,target,strategy]=preset;F.kind.value=k;F.target.value=target;F.strategy.value=strategy;F.goal.value=`${title} في ${u.domain} · ${u.concept}`;F.activity.value=strategy+' ثم تقويم مستقل في '+u.domain}
+ $('#slots').innerHTML=Array.from({length:count},(_,i)=>slotHtml(T.slot(i+1,1,30,''),uuid())).join('');advanced.open=true;$('#err').hidden=true;advanced.scrollIntoView({block:'nearest'})};
+}
+
+function render(){collect();$('#title').textContent=tabs[tab];$('#nav').innerHTML=navUi();$('#tools').innerHTML=btn('batch','رصد التشخيص')+btn('theme',icon(10),'','aria-label="تبديل المظهر"')+btn('backup',icon(9)+' النسخ والنقل')+btn('print',icon(8)+' الطباعة')+btn('draft',icon(11)+' خطة جديدة','primary');$('#filters').innerHTML=filters();if($('#more'))$('#more').ontoggle=x=>wide=x.target.open;
+ $('#content').innerHTML=[dashboard,matrix,grouping,individual,grouping,activities,grouping,follow,()=>T.center(api())][tab]();formatTeacher()}
+function api(){return {e,fmt,avg,uniq,delta,decision,detailStatus,historyRows,interimScore,btn,chip,sel,check,table,panel,empty,download,person,questions,qhtml,staff,rows,live,visible,selected,active,chosen,w,f,tab,K,draft,scopeRows,all:T.rows(S,w.checks,true).filter(r=>D.indexOf(r.domain)<6||r.score!=null),today}}
 function change(x){if(x.closest('#filters')&&x.name){f[x.name]=x.value;if(x.name==='subject'&&!listD().includes(f.domain))f.domain='';limit=12;render()}
  else if(x.dataset.person){x.checked?selected.add(x.dataset.person):selected.delete(x.dataset.person);render()}
  else if(x.name==='active'){active=x.value;render()}
- else if(x.name.startsWith('q:')){const id=x.name.slice(2);x.checked?chosen.add(id):chosen.delete(id);render()}}
+ else if(x.name?.startsWith('q:')){const id=x.name.slice(2);x.checked?chosen.add(id):chosen.delete(id);render()}}
 document.addEventListener('change',ev=>{try{change(ev.target)}catch(ex){warn(ex)}});
 const getPlan=k=>w.plans.find(p=>p.id===k);
-async function click(act){const [a,b,c]=act.split(':');switch(a){
- case 'go':tab=+b;if(tab===6)f.kind='enrich';if(tab!==6&&f.kind==='enrich'&&$('#title').textContent==='الإثراء')delete f.kind;window.scrollTo(0,0);break;
+async function click(act){const [a,b,c]=act.split(':');if($('#dialog .otherLinks')&&$('#dialog').open)$('#dialog').close();switch(a){
+ case 'extras':return menuUi();
+ case 'go':if($('#dialog').open)$('#dialog').close();filterOpen=false;tab=+b;if(tab===6)f.kind='enrich';if(tab!==6&&f.kind==='enrich'&&$('#title').textContent==='الإثراء')delete f.kind;window.scrollTo(0,0);break;
  case 'clear':f={};selected.clear();chosen.clear();limit=12;break;
  case 'theme':document.body.classList.toggle('dark');try{localStorage.setItem('tkDark',+document.body.classList.contains('dark'))}catch{}return;
  case 'backup':return backup();case 'close':$('#dialog').close();return;
  case 'choose':return modal('تحديد الطلاب',`<div class="names" style="max-height:52vh">${visible.map(id=>check(id,e(names[id]),selected.has(id))).join('')}</div>`,o=>{selected=new Set(Object.keys(o))},'تطبيق التحديد');
  case 'selectAll':selected=visible.every(id=>selected.has(id))?new Set():new Set(visible);break;
  case 'student':active=b;tab=3;break;
+ case 'task':return openTasks(b);case 'batch':return batch();case 'mark':return batch(b,getPlan(c));
  case 'verify':return verify(b,+c);
  case 'new':return editor(rows.filter(r=>r.student===b&&r.domain===D[c]));
  case 'group':return editor(scopeRows().filter(r=>r.domain===D[b]&&r.kind===c));
  case 'draft':{const rs=(tab===3?rows.filter(r=>r.student===active):scopeRows()).filter(r=>!r.hold);if(!rs.length)throw Error('لا توجد نتائج متاحة. تحقّق من المشاركة أو عدّل الفلاتر.');const pairs=uniq(rs.map(r=>D.indexOf(r.domain)+':'+r.kind));const pick=k=>rs.filter(x=>D.indexOf(x.domain)+':'+x.kind===k);if(pairs.length===1)return editor(pick(pairs[0]));return modal('تحديد المجموعة',sel('pair','المجال ونوع التدخل',Object.fromEntries(pairs.map(k=>{const g=pick(k);return [k,`${g[0].domain} · ${K[g[0].kind]} · ${g.length} طلاب`]})),'',null)+`<p>يشمل الاختيار الطلاب المطابقين للمجال والتدخل فقط. للتخصيص اختر الطلاب قبل إنشاء الخطة.</p>`,o=>{editor(pick(o.pair));return false},'متابعة')}
- case 'edit':case 'again':return editor([],getPlan(b),c,a==='again');
+ case 'edit':return editor([],getPlan(b),c);
+ case 'again':{const scope=tab===3?live.filter(r=>r.student===active):current();return continueSelected(getPlan(b),scope.map(r=>r.student))}
+ case 'closeCycle':case 'reopenCycle':case 'approveCycle':return cycleChange(a,getPlan(b));
  case 'inherit':{if(!confirm('استعادة حقول المجموعة دون حذف قياسات الطالب؟'))return;let n=structuredClone(w);delete n.plans.find(p=>p.id===b).overrides[c];await commit(n);$('#dialog').close();break}
  case 'addSlot':case 'repeatSlot':{const last=$$('#slots [data-slot]').at(-1),vs=[...last.querySelectorAll('input')].map(x=>x.value);$('#slots').insertAdjacentHTML('beforeend',slotHtml(T.slot(+vs[0]+(a==='addSlot'?1:0),+vs[1],+vs[2],a==='addSlot'?'':vs[3]),uuid()));return}
  case 'record':return record(getPlan(b),c);
